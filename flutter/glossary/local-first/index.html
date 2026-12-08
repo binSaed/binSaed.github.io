@@ -110,7 +110,7 @@
     <link rel="icon" type="image/png" sizes="512x512" href="/icon-512.png" />
     <link rel="apple-touch-icon" href="/icon-192.png" />
     <link rel="manifest" href="/site.webmanifest" />
-    <script type="module" crossorigin src="/assets/index-DkqrqtDV.js"></script>
+    <script type="module" crossorigin src="/assets/index-D15137nr.js"></script>
     <link rel="modulepreload" crossorigin href="/assets/react-vendor-B2qPguBR.js">
     <link rel="stylesheet" crossorigin href="/assets/index-BN7S2TgY.css">
       <style id="prerender-fallback">
@@ -173,7 +173,7 @@
         <p><a href="/flutter/">← Flutter Reference</a></p>
         <h1>What is Local-First Architecture?</h1>
         <p class="pr-tags">Data &amp; Connectivity · Advanced</p>
-        <p class="pr-muted">By Abdelrahman Saed — Lead Mobile Engineer. Last updated: 2026-08-10.</p>
+        <p class="pr-muted">By Abdelrahman Saed — Lead Mobile Engineer. Last updated: 2026-12-08.</p>
         <p class="pr-summary">Local-first architecture is a software design philosophy where the local device holds the authoritative copy of the user's data. All reads and writes go to the local database; the server exists to synchronize and back up, not to serve as the primary data source. This gives the app instant responsiveness, full offline capability, and user data ownership.</p>
         <h2>How it works</h2>
 <p>Local-first goes beyond offline-first by redefining the source of truth:</p>
@@ -188,7 +188,7 @@
 
 Offline-first read path:
   Widget → Repository → try cache → if miss, fetch from network → update cache</code></pre>
-<p>At iStoria, we are fully local-first: every read of user progress, chapters, streaks, and levels comes from the Drift database on the device. PowerSync streams changes between that database and the Postgres backend. The UI never awaits a network call to render user data.</p>
+<p>At iStoria, learner data is fully local-first: every read of user progress, chapters, streaks, and levels comes from the Drift database on the device. PowerSync streams changes between that database and the Postgres backend. The UI never awaits a network call to render user data. The story catalog itself is server-published content, so it stays offline-first (cached on the device, server-authoritative) — we pick the model per data type.</p>
 
         <h2>When to use it</h2>
 <p><strong>Choose local-first when:</strong></p>
