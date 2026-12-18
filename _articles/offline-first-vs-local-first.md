@@ -5,7 +5,7 @@ date: 2026-07-07
 readTime: 7 min read
 tags: [Offline-first, Architecture, Flutter, PowerSync]
 author: Abdelrahman Saed
-description: "Offline-first and local-first get used interchangeably, but they answer different questions — one is about whether the app works with no network, the other about who owns the canonical copy of the data. Where the line falls, with examples from a 5M-user Flutter app."
+description: "Offline-first and local-first get used interchangeably, but they answer different questions — one is about whether the app works with no network, the other about who owns the canonical copy of the data. Where the line falls, with examples from a 6M-user Flutter app."
 url: https://bnsaed.com/articles/offline-first-vs-local-first
 ---
 
@@ -13,7 +13,7 @@ url: https://bnsaed.com/articles/offline-first-vs-local-first
 
 *Subtitle: The two terms get used interchangeably, but they answer different questions. One is about whether the app works with no network; the other is about who owns the canonical copy of the data.*
 
-"Offline-first" and "local-first" sound like synonyms, and plenty of posts treat them as one. They're not. **Offline-first** asks a question about *availability* — does the app keep working when the network drops? **Local-first** asks a question about *authority* — is the copy of the data on your device the real one, or just a cache of the server's? Every local-first app is offline-first, but the large majority of offline-first apps are not local-first. This piece draws the line, and shows where a real 5M-user Flutter app actually sits.
+"Offline-first" and "local-first" sound like synonyms, and plenty of posts treat them as one. They're not. **Offline-first** asks a question about *availability* — does the app keep working when the network drops? **Local-first** asks a question about *authority* — is the copy of the data on your device the real one, or just a cache of the server's? Every local-first app is offline-first, but the large majority of offline-first apps are not local-first. This piece draws the line, and shows where a real 6M-user Flutter app actually sits.
 
 ## The one-sentence difference
 

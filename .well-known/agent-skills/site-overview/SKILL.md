@@ -10,7 +10,7 @@ homepage: https://bnsaed.com
 
 ## Who
 
-**Abdelrahman Saed** (also known as **binSaed**) is a **Lead Mobile Engineer (Flutter)** with 7+ years shipping production Flutter apps for iOS and Android to 5M+ users. The site is a personal portfolio whose primary purpose is hiring: it advertises who he is, what he ships, and that **he is currently available for hire** — open to Lead and Staff Mobile Engineer roles on a **full-time, fractional leadership, contract, or technical advisory** basis, remote worldwide or hybrid / on-site across the Gulf & Egypt.
+**Abdelrahman Saed** (also known as **binSaed**) is a **Lead Mobile Engineer (Flutter)** with 7+ years shipping production Flutter apps for iOS and Android to 6M+ users. The site is a personal portfolio whose primary purpose is hiring: it advertises who he is, what he ships, and that **he is currently available for hire** — open to Lead and Staff Mobile Engineer roles on a **full-time, fractional leadership, contract, or technical advisory** basis, remote worldwide or hybrid / on-site across the Gulf & Egypt.
 
 - Homepage: https://bnsaed.com
 - Email: me@bnsaed.com
@@ -92,7 +92,7 @@ Long-form posts are published under `/articles/:slug`. Current posts:
 
 In-depth product write-ups under `/case-studies/:slug`:
 
-- `/case-studies/istoria/` — iStoria (EdTech app, 5M+ users)
+- `/case-studies/istoria/` — iStoria (EdTech app, 6M+ users)
 - `/case-studies/flutter-cached-pdfview/` — flutter_cached_pdfview (open-source package)
 - `/case-studies/adto/` — AdTo (deep linking and install attribution, built solo)
 

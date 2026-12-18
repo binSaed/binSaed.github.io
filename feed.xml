@@ -5,7 +5,7 @@
     <link>https://bnsaed.com/</link>
     <description>Writing and case studies by Abdelrahman Saed — Flutter, mobile architecture, release engineering, and CI/CD automation.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 01:03:06 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 10:10:20 GMT</lastBuildDate>
     <atom:link href="https://bnsaed.com/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Case study: AdTo: Deferred Deep Linking and Attribution, Built Solo — Deep links and install attribution for Flutter and React Native apps, built by one engineer.</title>
@@ -24,7 +24,7 @@
       <link>https://bnsaed.com/articles/offline-first-vs-local-first/</link>
       <guid isPermaLink="true">https://bnsaed.com/articles/offline-first-vs-local-first/</guid>
       <pubDate>Tue, 07 Jul 2026 00:00:00 GMT</pubDate>
-      <description>Offline-first vs local-first: one is about working with no network, the other about who owns the canonical data — with examples from a 5M-user Flutter app.</description>
+      <description>Offline-first vs local-first: one is about working with no network, the other about who owns the canonical data — with examples from a 6M-user Flutter app.</description>
       <category>Offline-first</category>
       <category>Architecture</category>
       <category>Flutter</category>
@@ -46,7 +46,7 @@
       <link>https://bnsaed.com/articles/managing-large-flutter-codebases/</link>
       <guid isPermaLink="true">https://bnsaed.com/articles/managing-large-flutter-codebases/</guid>
       <pubDate>Mon, 06 Jul 2026 00:00:00 GMT</pubDate>
-      <description>Hard-won lessons from scaling iStoria — a 220K+ line, 60+ module Flutter app serving 5M+ learners — into a codebase a small team can still ship weekly.</description>
+      <description>Hard-won lessons from scaling iStoria — a 220K+ line, 60+ module Flutter app serving 6M+ learners — into a codebase a small team can still ship weekly.</description>
       <category>Flutter</category>
       <category>Dart</category>
       <category>Architecture</category>
@@ -57,7 +57,7 @@
       <link>https://bnsaed.com/case-studies/flutter-cached-pdfview/</link>
       <guid isPermaLink="true">https://bnsaed.com/case-studies/flutter-cached-pdfview/</guid>
       <pubDate>Mon, 29 Jun 2026 00:00:00 GMT</pubDate>
-      <description>The fastest cached PDF viewer for Flutter — native rendering, on-device caching, opens instantly and works offline. 134+ stars, 501+ pub.dev likes, 57K+ downloads.</description>
+      <description>The fastest cached PDF viewer for Flutter — native rendering, on-device caching, opens instantly and works offline. 134+ stars, 501+ pub.dev likes, 57K+ downloads / 30 days.</description>
       <category>Flutter</category>
       <category>Dart</category>
       <category>Open Source</category>
@@ -77,7 +77,7 @@
       <category>Feature Flags</category>
     </item>
     <item>
-      <title>Case study: Offline-First Flutter at 5M Learners — A local-first Flutter data layer — Drift, PowerSync, and a custom offline write queue — so learners never wait on the network.</title>
+      <title>Case study: Offline-First Flutter at 6M+ Learners — A local-first Flutter data layer — Drift, PowerSync, and a custom offline write queue — so learners never wait on the network.</title>
       <link>https://bnsaed.com/case-studies/offline-first-sync/</link>
       <guid isPermaLink="true">https://bnsaed.com/case-studies/offline-first-sync/</guid>
       <pubDate>Mon, 29 Jun 2026 00:00:00 GMT</pubDate>
@@ -89,11 +89,11 @@
       <category>Architecture</category>
     </item>
     <item>
-      <title>Case study: Scaling iStoria: Offline-First Architecture for 5M+ Learners — Offline-first Flutter architecture behind story-based English learning for 5M+ learners</title>
+      <title>Case study: Scaling iStoria: Offline-First Architecture for 6M+ Learners — Offline-first Flutter architecture behind story-based English learning for 6M+ learners</title>
       <link>https://bnsaed.com/case-studies/istoria/</link>
       <guid isPermaLink="true">https://bnsaed.com/case-studies/istoria/</guid>
       <pubDate>Mon, 29 Jun 2026 00:00:00 GMT</pubDate>
-      <description>How I scaled iStoria to 5M+ learners — offline-first sync with conflict resolution, weekly releases, and 99.9% crash-free held at scale.</description>
+      <description>How I scaled iStoria to 6M+ learners — offline-first sync with conflict resolution, weekly releases, and 99.9% crash-free held at scale.</description>
       <category>Flutter</category>
       <category>EdTech</category>
       <category>Offline-first</category>

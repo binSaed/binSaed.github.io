@@ -54,7 +54,7 @@
     <meta property="og:image" content="https://bnsaed.com/hub-og/flutter.png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="Abdelrahman Saed — Lead Mobile Engineer & Flutter Architect. 5M+ users, 99.9% crash-free, 75% faster releases." />
+    <meta property="og:image:alt" content="Abdelrahman Saed — Lead Mobile Engineer & Flutter Architect. 6M+ users, 99.9% crash-free, 75% faster releases." />
     <meta property="og:site_name" content="Abdelrahman Saed" />
 
     <!-- Twitter -->
@@ -65,7 +65,7 @@
     <meta name="twitter:title" content="What is BLoC in Flutter? State Management Explained" />
     <meta name="twitter:description" content="BLoC (Business Logic Component) is a reactive state management pattern for Flutter that uses streams to separate business logic from UI. Learn how it works and when to use it." />
     <meta name="twitter:image" content="https://bnsaed.com/hub-og/flutter.png" />
-    <meta name="twitter:image:alt" content="Abdelrahman Saed — Lead Mobile Engineer & Flutter Architect. 5M+ users, 99.9% crash-free, 75% faster releases." />
+    <meta name="twitter:image:alt" content="Abdelrahman Saed — Lead Mobile Engineer & Flutter Architect. 6M+ users, 99.9% crash-free, 75% faster releases." />
 
     <!-- Structured Data (JSON-LD)
          A single connected @graph with stable @id anchors (#person, #website,
@@ -76,7 +76,7 @@
          this static copy is the identity baseline the SPA ships with. -->
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"DefinedTerm","name":"BLoC","description":"BLoC (Business Logic Component) is a reactive state management pattern for Flutter that separates business logic from presentation using streams. Events go in, states come out, and the UI never touches business logic directly — it reacts to state changes the way it reacts to any data source.","url":"https://bnsaed.com/flutter/glossary/bloc/","inLanguage":"en","termCode":"BLoC","isPartOf":{"@id":"https://bnsaed.com/#website"}}</script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://bnsaed.com/"},{"@type":"ListItem","position":2,"name":"Flutter Reference","item":"https://bnsaed.com/flutter/"},{"@type":"ListItem","position":3,"name":"BLoC","item":"https://bnsaed.com/flutter/glossary/bloc/"}]}</script>
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is the difference between BLoC and Cubit?","acceptedAnswer":{"@type":"Answer","text":"Cubit is a simplified version of BLoC that replaces event classes with direct method calls. Instead of dispatching an `IncrementPressed` event, you call `increment()`. Cubit is better for simple state; BLoC is better when you need the event trail or complex event-to-state transformations."}},{"@type":"Question","name":"Is BLoC still recommended in 2026?","acceptedAnswer":{"@type":"Answer","text":"Yes. BLoC remains the most battle-tested state management pattern for large Flutter apps. It is the default at companies like iStoria (5M+ users) and is actively maintained with the flutter_bloc package. For new apps, Cubit (BLoC without events) is often a better starting point, migrating to full BLoC when event granularity is needed."}},{"@type":"Question","name":"Does BLoC work with offline-first apps?","acceptedAnswer":{"@type":"Answer","text":"Yes — BLoC pairs naturally with offline-first architectures. The bloc receives events from the UI, calls repository methods (which read from the local database first), and emits state. Whether the data came from the local Drift database or a PowerSync sync round-trip is transparent to the bloc."}}]}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is the difference between BLoC and Cubit?","acceptedAnswer":{"@type":"Answer","text":"Cubit is a simplified version of BLoC that replaces event classes with direct method calls. Instead of dispatching an `IncrementPressed` event, you call `increment()`. Cubit is better for simple state; BLoC is better when you need the event trail or complex event-to-state transformations."}},{"@type":"Question","name":"Is BLoC still recommended in 2026?","acceptedAnswer":{"@type":"Answer","text":"Yes. BLoC remains the most battle-tested state management pattern for large Flutter apps. It is the default at companies like iStoria (6M+ users) and is actively maintained with the flutter_bloc package. For new apps, Cubit (BLoC without events) is often a better starting point, migrating to full BLoC when event granularity is needed."}},{"@type":"Question","name":"Does BLoC work with offline-first apps?","acceptedAnswer":{"@type":"Answer","text":"Yes — BLoC pairs naturally with offline-first architectures. The bloc receives events from the UI, calls repository methods (which read from the local database first), and emits state. Whether the data came from the local Drift database or a PowerSync sync round-trip is transparent to the bloc."}}]}</script>
 
     <!-- Fonts: loaded from the document head (not CSS @import) so the browser
          discovers them immediately instead of after the CSS bundle downloads.
@@ -110,9 +110,9 @@
     <link rel="icon" type="image/png" sizes="512x512" href="/icon-512.png" />
     <link rel="apple-touch-icon" href="/icon-192.png" />
     <link rel="manifest" href="/site.webmanifest" />
-    <script type="module" crossorigin src="/assets/index-D15137nr.js"></script>
+    <script type="module" crossorigin src="/assets/index-CNbNM4G-.js"></script>
     <link rel="modulepreload" crossorigin href="/assets/react-vendor-B2qPguBR.js">
-    <link rel="stylesheet" crossorigin href="/assets/index-BN7S2TgY.css">
+    <link rel="stylesheet" crossorigin href="/assets/index-Bet3j2jp.css">
       <style id="prerender-fallback">
 #root .prerender-content{min-height:100vh;background:#f4eddd;color:#211c17;font-family:Georgia,'Times New Roman',serif;line-height:1.7}
 #root .prerender-content .pr-wrap{max-width:48rem;margin:0 auto;padding:3.5rem 1.5rem 5rem}
@@ -204,7 +204,7 @@ class CounterBloc extends Bloc&lt;CounterEvent, CounterState&gt; {
     });
   }
 }</code></pre>
-<p>At iStoria (5M+ users, 50+ modules), every feature follows the same pattern: events define every user intent, states define every UI configuration, and the bloc mediates. The result is that a new engineer can read any feature's event/state classes and understand its full behaviour without touching the UI layer.</p>
+<p>At iStoria (6M+ users, 60+ modules), every feature follows the same pattern: events define every user intent, states define every UI configuration, and the bloc mediates. The result is that a new engineer can read any feature's event/state classes and understand its full behaviour without touching the UI layer.</p>
 
         <h2>When to use it</h2>
 <p><strong>Choose BLoC when:</strong></p>
@@ -255,7 +255,7 @@ class CounterBloc extends Bloc&lt;CounterEvent, CounterState&gt; {
         </ul>
         <h2>Related case studies</h2>
         <ul>
-          <li><a href="/case-studies/istoria/">Scaling iStoria: Offline-First Architecture for 5M+ Learners</a></li>
+          <li><a href="/case-studies/istoria/">Scaling iStoria: Offline-First Architecture for 6M+ Learners</a></li>
         </ul>
         <h2>Package picks</h2>
         <ul>
@@ -265,13 +265,14 @@ class CounterBloc extends Bloc&lt;CounterEvent, CounterState&gt; {
         <h3>What is the difference between BLoC and Cubit?</h3>
         <p>Cubit is a simplified version of BLoC that replaces event classes with direct method calls. Instead of dispatching an <code>IncrementPressed</code> event, you call <code>increment()</code>. Cubit is better for simple state; BLoC is better when you need the event trail or complex event-to-state transformations.</p>
         <h3>Is BLoC still recommended in 2026?</h3>
-        <p>Yes. BLoC remains the most battle-tested state management pattern for large Flutter apps. It is the default at companies like iStoria (5M+ users) and is actively maintained with the flutter_bloc package. For new apps, Cubit (BLoC without events) is often a better starting point, migrating to full BLoC when event granularity is needed.</p>
+        <p>Yes. BLoC remains the most battle-tested state management pattern for large Flutter apps. It is the default at companies like iStoria (6M+ users) and is actively maintained with the flutter_bloc package. For new apps, Cubit (BLoC without events) is often a better starting point, migrating to full BLoC when event granularity is needed.</p>
         <h3>Does BLoC work with offline-first apps?</h3>
         <p>Yes — BLoC pairs naturally with offline-first architectures. The bloc receives events from the UI, calls repository methods (which read from the local database first), and emits state. Whether the data came from the local Drift database or a PowerSync sync round-trip is transparent to the bloc.</p>
 
         <hr />
         <p class="pr-muted"><strong>Available for hire.</strong> Abdelrahman Saed is a Lead Mobile Engineer (Flutter) — open to full-time, fractional, contract, or advisory work. <a href="/hire/">Hire me →</a></p>
         <p class="pr-muted"><a href="https://calendly.com/bnsaed/meet">Book a 20-minute call</a> · <a href="https://bnsaed.com/CV/cv.pdf">Download the CV (PDF)</a> · <a href="/hire/">See how I work</a></p>
+        <p class="pr-muted">Explore: <a href="/flutter/">Flutter Reference — glossary, comparisons &amp; guides</a> · <a href="/articles/">Articles</a> · <a href="/case-studies/">Case studies</a> · <a href="/projects/">Projects</a></p>
       </div>
     </div></div>
   </body>

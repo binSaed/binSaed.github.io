@@ -7,7 +7,7 @@
 
 ## Profile
 
-I build mobile systems that hold at scale. 7 years shipping production iOS and Android to 5M+ users — and the throughline is always the same: architecture that doesn't rot under growth, releases that ship on schedule, and teams that get sharper every sprint.
+I build mobile systems that hold at scale. 7+ years shipping production iOS and Android to 6M+ users — and the throughline is always the same: architecture that doesn't rot under growth, releases that ship on schedule, and teams that get sharper every sprint.
 
 Today I lead a 4-engineer mobile squad at iStoria. I own the architecture, the release pipeline, and the engineering culture. We cut our release cycle from four weeks to one, held a 99.9% crash-free rate across 350+ releases, and built a platform where four engineers out-ship teams twice their size.
 
@@ -15,7 +15,7 @@ What I care about: making the right thing the default. Offline-first reads so no
 
 ## Scale, in numbers
 
-- **5M+** — users reached
+- **6M+** — users reached
 - **350+** — production releases
 - **99.9%** — crash-free rate
 - **7+** — years shipping mobile

@@ -2,7 +2,7 @@
 title: "AdTo: Deferred Deep Linking and Attribution, Built Solo — Deep links and install attribution for Flutter and React Native apps, built by one engineer."
 slug: adto
 date: 2026-11-01
-dateModified: 2026-11-15
+dateModified: 2026-12-18
 readTime: 8 min read
 tags: [Deep Linking, Install Attribution, TypeScript, Flutter, React Native]
 author: Abdelrahman Saed
@@ -21,7 +21,7 @@ How I built AdTo alone: deferred deep linking and install attribution for Flutte
 
 AdTo is deep linking, deferred deep linking and install attribution for Flutter and React Native apps. A tap on an AdTo link opens the installed app on the screen the link points to. If the app isn't installed, the tap goes through the right app store, and AdTo tries to carry that screen through the install to the first launch. When the evidence is strong enough, the install is credited to the link that brought it, and so are the app's later events and revenue. When it isn't, the new user can still land on the right screen while no link gets the credit.
 
-I built it alone in 2026, alongside my day job leading mobile at iStoria. The reason was close to home: iStoria was paying thousands of dollars a year for its referral tracking, and Firebase Dynamic Links, the free option many Flutter apps relied on, had been shut down.
+I built it alone in 2026, alongside my day job leading mobile at iStoria. The reason was close to home: iStoria was paying thousands of dollars a year for its referral tracking, and Firebase Dynamic Links, the free option many Flutter apps relied on, was being shut down: on 11 January 2027 its links begin failing, gradually, until every click returns a 404.
 
 iStoria's referral program now runs on AdTo. Each learner shares one personal link. When an invited friend signs up from an install credited to that link, a signed webhook tells iStoria to grant the inviter free premium days. The customer's side of that story is on [adto.app](https://adto.app/customers/istoria). This study is the builder's side: the architecture, the attribution logic, and the alternatives I rejected along the way.
 

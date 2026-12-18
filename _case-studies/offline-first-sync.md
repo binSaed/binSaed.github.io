@@ -1,14 +1,15 @@
 ---
-title: "Offline-First Flutter at 5M Learners — A local-first Flutter data layer — Drift, PowerSync, and a custom offline write queue — so learners never wait on the network."
+title: "Offline-First Flutter at 6M+ Learners — A local-first Flutter data layer — Drift, PowerSync, and a custom offline write queue — so learners never wait on the network."
 slug: offline-first-sync
 date: 2026-06-29
+dateModified: 2026-12-18
 readTime: 6 min read
 tags: [Flutter, Offline-first, PowerSync, Drift, Architecture]
 author: Abdelrahman Saed
 url: https://bnsaed.com/case-studies/offline-first-sync
 ---
 
-# Offline-First Flutter at 5M Learners — Case Study
+# Offline-First Flutter at 6M+ Learners — Case Study
 
 A local-first Flutter data layer — Drift, PowerSync, and a custom offline write queue — so learners never wait on the network.
 
@@ -18,7 +19,7 @@ How iStoria's Flutter app stays fully usable offline: local-first reads from Dri
 
 ## Key metrics
 
-- **5M+** — Learners, offline-capable
+- **6M+** — Learners, offline-capable
 - **99.9%** — Crash-free sessions
 - **Local-first** — Every read
 - **iOS + Android** — One data layer
@@ -29,7 +30,7 @@ How iStoria's Flutter app stays fully usable offline: local-first reads from Dri
 
 iStoria's learners study on the move — commutes, spotty Wi-Fi, metered data, planes. For a learning app, the worst possible moment to stall is when someone opens it to continue a lesson and the screen spins waiting on a network round-trip to fetch *their own progress*.
 
-So "works offline" was never a feature to bolt on at the end. For 5M+ learners across iOS and Android, the app had to treat the network as something that *reconciles* state in the background — not something the UI blocks on — and do that without losing a single completed chapter when a device drops offline mid-session and comes back an hour later.
+So "works offline" was never a feature to bolt on at the end. For 6M+ learners across iOS and Android, the app had to treat the network as something that *reconciles* state in the background — not something the UI blocks on — and do that without losing a single completed chapter when a device drops offline mid-session and comes back an hour later.
 
 ## Constraints
 
@@ -39,7 +40,7 @@ The hard requirements the data layer had to satisfy at once:
 - **Writes must survive going offline.** Finishing a chapter on the subway can't be lost; the write has to persist locally and replay when connectivity returns.
 - **Reconcile without data loss.** When an account syncs from two states, the merge has to be deterministic — no silently overwritten progress.
 - **Never leak credentials to disk.** A queued offline request persisted to storage must not carry an auth token in plaintext.
-- **Hold at millions.** Whatever the design, it had to stay stable at 5M+ accounts without turning the local database into a liability.
+- **Hold at millions.** Whatever the design, it had to stay stable at 6M+ accounts without turning the local database into a liability.
 
 ## The Solution
 
@@ -83,11 +84,11 @@ The payoff is felt, not benchmarked:
 - **No spinner on your own progress.** Opening the app mid-commute shows your chapters, streaks, and stages instantly, because they come from the device.
 - **Writes are never lost.** Finish a lesson offline and it's captured locally and synced later — the learner never hits a failure they have to retry.
 - **Bandwidth and battery saved.** The app isn't re-fetching state it already has; the network reconciles, it doesn't render.
-- **Stable at 5M+.** The local-first design held a 99.9% crash-free rate across millions of accounts on real, unreliable networks.
+- **Stable at 6M+.** The local-first design held a 99.9% crash-free rate across millions of accounts on real, unreliable networks.
 
 ## Results
 
-- **5M+ learners** on iOS and Android, each fully usable offline, at a **99.9% crash-free** rate.
+- **6M+ learners** on iOS and Android, each fully usable offline, at a **99.9% crash-free** rate.
 - Every feature built afterward **inherited offline support for free**, because the read/write plumbing lives in the shared data layer rather than in each screen.
 - A single, consistent `Either<Failure, T>` data flow across the app — offline and error states handled by design instead of re-invented per screen.
 

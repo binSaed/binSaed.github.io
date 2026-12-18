@@ -5,7 +5,7 @@
 
 ## About
 
-I'm **Abdelrahman Saed** (also known as **binSaed**) — a Lead Mobile Engineer with 7+ years building production Flutter apps for iOS and Android that have reached 5M+ users. I lead mobile architecture, platform engineering, and delivery: offline-first systems, CI/CD pipelines, and performance programs for high-growth mobile products. I currently lead the mobile squad at iStoria, owning architecture, release governance, and delivery for a 50+ module codebase. The full profile lives at [bnsaed.com/about](https://bnsaed.com/about/).
+I'm **Abdelrahman Saed** (also known as **binSaed**) — a Lead Mobile Engineer with 7+ years building production Flutter apps for iOS and Android that have reached 6M+ users. I lead mobile architecture, platform engineering, and delivery: offline-first systems, CI/CD pipelines, and performance programs for high-growth mobile products. I currently lead the mobile squad at iStoria, owning architecture, release governance, and delivery for a 60+ module codebase. The full profile lives at [bnsaed.com/about](https://bnsaed.com/about/).
 
 - Email: <me@bnsaed.com>
 - Book a meeting: <https://calendly.com/bnsaed/meet>
@@ -28,11 +28,11 @@ Work setup: **remote (worldwide)**, or **hybrid / on-site across the Gulf & Egyp
 
 ## Track record
 
-**5M+ Users · 99.9% Crash-Free Rate · 75% Faster Releases** — the three numbers behind the positioning above.
+**6M+ Users · 99.9% Crash-Free Rate · 75% Faster Releases** — the three numbers behind the positioning above.
 
 ## By the numbers
 
-7+ years shipping mobile · 5M+ users reached · 99.9% crash-free rate · 350+ production releases · 900+ PRs reviewed · 40K+ abuse accounts blocked.
+7+ years shipping mobile · 6M+ users reached · 99.9% crash-free rate · 350+ production releases · 900+ PRs reviewed · 40K+ abuse accounts blocked.
 
 ## Sections (deep links)
 
@@ -54,8 +54,8 @@ Work setup: **remote (worldwide)**, or **hybrid / on-site across the Gulf & Egyp
 
 Proof of impact, not a project list. The flagship, then the system deep dives:
 
-- [**Scaling iStoria: Offline-First Architecture for 5M+ Learners**](https://bnsaed.com/case-studies/istoria/) — how he took iStoria from founding to 5M+ learners: offline-first sync with selective per-key replication and conflict resolution, a release cycle cut from four weeks to one, and 99.9% crash-free at scale. (5M+ learners · 99.9% crash-free · 50+ modules · 800+ PRs merged · 75% shorter release cycle · 40K+ abuse accounts blocked.)
-- [Offline-First Flutter at 5M Learners](https://bnsaed.com/case-studies/offline-first-sync/) — Drift, PowerSync, and an offline write queue so learners never wait on the network.
+- [**Scaling iStoria: Offline-First Architecture for 6M+ Learners**](https://bnsaed.com/case-studies/istoria/) — how he took iStoria from founding to 6M+ learners: offline-first sync with selective per-key replication and conflict resolution, a release cycle cut from four weeks to one, and 99.9% crash-free at scale. (6M+ learners · 99.9% crash-free · 60+ modules · 800+ PRs merged · 75% shorter release cycle · 40K+ abuse accounts blocked.)
+- [Offline-First Flutter at 6M+ Learners](https://bnsaed.com/case-studies/offline-first-sync/) — Drift, PowerSync, and an offline write queue so learners never wait on the network.
 - [From Four-Week Releases to Weekly](https://bnsaed.com/case-studies/release-engineering/) — trunk-based development, a self-driving CI/CD pipeline, and feature flags.
 - [flutter_cached_pdfview: Cached PDF Viewer for Flutter](https://bnsaed.com/case-studies/flutter-cached-pdfview/) — the open-source package, in depth.
 - [AdTo: Deferred Deep Linking and Attribution, Built Solo](https://bnsaed.com/case-studies/adto/) — deep links and install attribution for Flutter and React Native apps, with credit kept separate from routing.
@@ -64,14 +64,14 @@ Also shipped: [Stickerawy](https://play.google.com/store/apps/details?id=com.sti
 
 ## How I Lead
 
-- **Technical Direction** — architecture decisions, RFCs, technical strategy, engineering standards. He owns the architecture direction for a 50+ module, 140+ route Flutter codebase, enforced through CI quality gates.
+- **Technical Direction** — architecture decisions, RFCs, technical strategy, engineering standards. He owns the architecture direction for a 60+ module, 140+ route Flutter codebase, enforced through CI quality gates.
 - **Team Growth** — mentoring, code reviews, hiring, delegation, raising engineering standards. He leads a 4-engineer iOS/Android squad, sets the hiring bar, and has reviewed 900+ PRs.
 - **Delivery** — release governance, CI/CD, feature flags, engineering velocity. Trunk-based development and end-to-end CI/CD ownership cut the release cycle 75% (four weeks to one) across 350+ production releases.
 - **Product Partnership** — balancing technical quality, product constraints, delivery speed, and long-term maintainability. Engineering serves learning outcomes, not features for their own sake.
 
 ## Experience
 
-- **Lead Mobile Engineer**, iStoria (Jun 2025 – Present) — lead a 4-engineer iOS/Android squad; cut the release cycle 75% (4 weeks → 1); architected a 50+ module Flutter codebase with 140+ routes.
+- **Lead Mobile Engineer**, iStoria (Jun 2025 – Present) — lead a 4-engineer iOS/Android squad; cut the release cycle 75% (4 weeks → 1); architected a 60+ module Flutter codebase with 140+ routes.
 - **Founding Mobile Engineer**, iStoria (Jan 2022 – Jun 2025) — shipped flagship growth & AI features; offline-first infrastructure (PowerSync + Drift); a cross-platform anti-piracy system that auto-blocked 40,000+ abusive accounts; ~35% cold-start / ~60% rendering / ~20% memory gains.
 - **Mobile Engineer**, Happy Trip (Oct 2020 – Jan 2022) — owned mobile delivery; networking SDK cutting networking code 60%; delivered the company's first mobile platform in 14 months.
 - **Mobile Engineer (Part-time)**, Tech Bay Portal (Feb 2021 – Oct 2021) — real-time GPS tracking and live trip updates resilient to intermittent connectivity.
@@ -81,7 +81,7 @@ Also shipped: [Stickerawy](https://play.google.com/store/apps/details?id=com.sti
 
 He maintains 7 packages on pub.dev and contributes upstream to the Flutter ecosystem:
 
-- [flutter_cached_pdfview](https://pub.dev/packages/flutter_cached_pdfview) — native PDF viewer for iOS & Android with caching and password-protected files (134+ GitHub stars, 501+ pub.dev likes, 57k+ downloads). [source](https://github.com/binSaed/flutter_cached_pdfview)
+- [flutter_cached_pdfview](https://pub.dev/packages/flutter_cached_pdfview) — native PDF viewer for iOS & Android with caching and password-protected files (134+ GitHub stars, 501+ pub.dev likes, 57K+ downloads / 30 days). [source](https://github.com/binSaed/flutter_cached_pdfview)
 - [clipboard_plus](https://pub.dev/packages/clipboard_plus) — clipboard plugin with silent content-type detection on iOS.
 - [flutter_zoom_checker](https://pub.dev/packages/flutter_zoom_checker) — display-zoom detection plugin.
 - [dio_firebase_performance_plus](https://github.com/binSaed/dio_firebase_performance_plus) — Dio interceptor streaming HTTP metrics to Firebase Performance.
@@ -139,11 +139,11 @@ Attribute the author when quoting.
 
 ### Who is Abdelrahman Saed?
 
-Abdelrahman Saed (also known as binSaed) is a Lead Mobile Engineer with 7+ years building production Flutter apps for iOS and Android that have reached 5M+ users. He currently leads the mobile squad at iStoria.
+Abdelrahman Saed (also known as binSaed) is a Lead Mobile Engineer with 7+ years building production Flutter apps for iOS and Android that have reached 6M+ users. He currently leads the mobile squad at iStoria.
 
 ### What is Abdelrahman Saed's current role?
 
-He is the Lead Mobile Engineer at iStoria, an English-language learning app, where he owns mobile architecture, release governance, and delivery for a 50+ module Flutter codebase serving 5M+ users.
+He is the Lead Mobile Engineer at iStoria, an English-language learning app, where he owns mobile architecture, release governance, and delivery for a 60+ module Flutter codebase serving 6M+ users.
 
 ### What technologies and skills does Abdelrahman Saed work with?
 
@@ -151,7 +151,7 @@ Flutter and Dart with BLoC/Cubit and Clean Architecture; offline-first data (Pow
 
 ### What are Abdelrahman Saed's notable projects?
 
-[flutter_cached_pdfview](https://pub.dev/packages/flutter_cached_pdfview), a popular open-source Flutter package for native PDF viewing with caching (134+ GitHub stars, 501+ pub.dev likes, 57k+ downloads); [iStoria](https://istoria.app/en/), a story-based English-learning app with 5M+ downloads; and Stickerawy, a WhatsApp stickers app with 500K+ installs. He is also building [AdTo](https://adto.app/), a deferred deep-link and install-attribution service for Flutter and React Native apps, currently in early access. He publishes packages on pub.dev under bnsaed.com.
+[flutter_cached_pdfview](https://pub.dev/packages/flutter_cached_pdfview), a popular open-source Flutter package for native PDF viewing with caching (134+ GitHub stars, 501+ pub.dev likes, 57K+ downloads / 30 days); [iStoria](https://istoria.app/en/), a story-based English-learning app with 6M+ downloads; and Stickerawy, a WhatsApp stickers app with 500K+ installs. He is also building [AdTo](https://adto.app/), a deferred deep-link and install-attribution service for Flutter and React Native apps, live in production at iStoria and free under 10K monthly active users. He publishes packages on pub.dev under bnsaed.com.
 
 ### How can I contact Abdelrahman Saed?
 

@@ -3,7 +3,7 @@
 > This is the markdown rendering of [bnsaed.com/hire](https://bnsaed.com/hire/), served when an agent requests `Accept: text/markdown`.
 > The HTML version remains the default for browsers.
 
-**Available for hire.** Let's build mobile systems that hold at scale — engineering leadership and technical expertise for high-stakes mobile products. Full-time mobile lead or Flutter tech lead, fractional leadership a few days a week, a fixed-scope engagement, or ongoing technical advisory. 5M+ users reached, 99.9% crash-free sessions, 350+ production releases, 900+ PRs reviewed.
+**Available for hire.** Let's build mobile systems that hold at scale — engineering leadership and technical expertise for high-stakes mobile products. Full-time mobile lead or Flutter tech lead, fractional leadership a few days a week, a fixed-scope engagement, or ongoing technical advisory. 6M+ users reached, 99.9% crash-free sessions, 350+ production releases, 900+ PRs reviewed.
 
 ## Service tiers
 
@@ -22,9 +22,9 @@ Engagement modes: full-time · fractional leadership · contract · technical ad
 
 ## Proof
 
-7 years of production Flutter — from founding-stage builds to leading the mobile squad behind a 5M+ user app:
+7+ years of production Flutter — from founding-stage builds to leading the mobile squad behind a 6M+ user app:
 
-- [Case studies](https://bnsaed.com/case-studies/) — iStoria (5M+ learners) and flutter_cached_pdfview (57K+ downloads), in depth.
+- [Case studies](https://bnsaed.com/case-studies/) — iStoria (6M+ learners) and flutter_cached_pdfview (57K+ downloads / 30 days), in depth.
 - [Projects](https://bnsaed.com/projects/) — open-source packages and shipped apps.
 - [Recommendations](https://bnsaed.com/recommendations/) — LinkedIn recommendations from managers and colleagues.
 - [CV / résumé](https://bnsaed.com/cv.md) — full work history in markdown.
@@ -33,7 +33,7 @@ Engagement modes: full-time · fractional leadership · contract · technical ad
 
 **Is Abdelrahman available for hire?** Yes — open to Lead and Staff Mobile Engineer roles on a full-time, fractional leadership, contract, or technical advisory basis, remote worldwide or hybrid / on-site across the Gulf and Egypt. He can start on two weeks' notice and typically replies within 24 hours.
 
-**Why is he open to new roles?** He's spent over four years building one product — iStoria, from founding mobile engineer to leading the mobile squad behind 5M+ learners. He's proud of that run, and after four years on the same product and business he's looking for a fresh set of engineering challenges to sink into. Nothing more complicated than that.
+**Why is he open to new roles?** He's spent over four years building one product — iStoria, from founding mobile engineer to leading the mobile squad behind 6M+ learners. He's proud of that run, and after four years on the same product and business he's looking for a fresh set of engineering challenges to sink into. Nothing more complicated than that.
 
 **What does an engagement look like?** It starts with a 20-minute intro call to scope the work. Full-time and fractional roles follow your interview process; contract and advisory work gets a written scope, timeline, and deliverables before any commitment. Start dates are two weeks from acceptance — the notice period at his current role. Rate is discussed on the call and scoped to the engagement type.
 

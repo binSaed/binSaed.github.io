@@ -5,7 +5,7 @@ date: 2026-07-06
 readTime: 9 min read
 tags: [Flutter, Dart, Architecture, Scale]
 author: Abdelrahman Saed
-description: "Hard-won lessons from scaling iStoria — a 220K+ line, 60+ module Flutter app serving 5M+ learners — into a codebase a small team can still ship weekly."
+description: "Hard-won lessons from scaling iStoria — a 220K+ line, 60+ module Flutter app serving 6M+ learners — into a codebase a small team can still ship weekly."
 url: https://bnsaed.com/articles/managing-large-flutter-codebases
 ---
 
@@ -19,7 +19,7 @@ url: https://bnsaed.com/articles/managing-large-flutter-codebases
 
 Most Flutter advice is written for the app you start with: one `lib/` folder, a handful of screens, a `main.dart` you can read top to bottom. That advice quietly stops working somewhere around the point where no single person has read the whole codebase anymore.
 
-I lead mobile on **[iStoria](/case-studies/istoria)**, a story-based English-learning app on iOS and Android. Over a few years it has grown into roughly **220,000 lines of Dart across ~1,300 files**, **60+ feature modules**, and nearly **30,000 commits** — built and maintained by a small team, shipping weekly, at a 99.9% crash-free rate to **5M+ learners**. At that size, the enemy isn't any single hard problem. It's *entropy*: the slow drift where every change gets a little riskier, every merge a little scarier, and onboarding a new engineer takes a little longer than it did last quarter.
+I lead mobile on **[iStoria](/case-studies/istoria)**, a story-based English-learning app on iOS and Android. Over a few years it has grown into roughly **220,000 lines of Dart across ~1,300 files**, **60+ feature modules**, and nearly **30,000 commits** — built and maintained by a small team, shipping weekly, at a 99.9% crash-free rate to **6M+ learners**. At that size, the enemy isn't any single hard problem. It's *entropy*: the slow drift where every change gets a little riskier, every merge a little scarier, and onboarding a new engineer takes a little longer than it did last quarter.
 
 Managing a large Flutter codebase is mostly about fighting that entropy with structure. The practices below are the ones that actually held up under load: **feature-first modularization with a hard `core`/`features` boundary; one predictable data-flow layering in every module; disciplined dependency injection; code generation to delete boilerplate; conventions enforced by tooling instead of reviewers; owning the dependencies you can't afford to have break; treating offline-first as an architecture rather than a feature; and automating the repository itself so the boring, error-prone chores stop landing on people.** None of them are exotic. The discipline is in applying them *consistently* across 60 modules, not just the three you touched this week.
 

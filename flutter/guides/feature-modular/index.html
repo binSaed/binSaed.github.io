@@ -31,7 +31,7 @@
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Flutter Feature-First Modular Architecture Guide | Abdelrahman Saed</title>
-    <meta name="description" content="How to structure a Flutter app feature-first with modular packages. Folder structure, shared kernels, and boundary rules from a 50+ module production codebase." />
+    <meta name="description" content="How to structure a Flutter app feature-first with modular packages. Folder structure, shared kernels, and boundary rules from a 60+ module production codebase." />
     <meta name="author" content="Abdelrahman Saed" />
     <meta name="robots" content="index, follow" />
     <meta name="keywords" content="Lead Mobile Engineer, Mobile Engineer, Flutter Architect, Flutter, Dart, iOS, Android, BLoC, Cubit, Clean Architecture, Abdelrahman Saed, binSaed" />
@@ -50,11 +50,11 @@
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://bnsaed.com/flutter/guides/feature-modular/" />
     <meta property="og:title" content="Flutter Feature-First Modular Architecture Guide" />
-    <meta property="og:description" content="How to structure a Flutter app feature-first with modular packages. Folder structure, shared kernels, and boundary rules from a 50+ module production codebase." />
+    <meta property="og:description" content="How to structure a Flutter app feature-first with modular packages. Folder structure, shared kernels, and boundary rules from a 60+ module production codebase." />
     <meta property="og:image" content="https://bnsaed.com/hub-og/flutter.png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="Abdelrahman Saed — Lead Mobile Engineer & Flutter Architect. 5M+ users, 99.9% crash-free, 75% faster releases." />
+    <meta property="og:image:alt" content="Abdelrahman Saed — Lead Mobile Engineer & Flutter Architect. 6M+ users, 99.9% crash-free, 75% faster releases." />
     <meta property="og:site_name" content="Abdelrahman Saed" />
 
     <!-- Twitter -->
@@ -63,9 +63,9 @@
     <meta name="twitter:creator" content="@bin____saed" />
     <meta name="twitter:url" content="https://bnsaed.com/flutter/guides/feature-modular/" />
     <meta name="twitter:title" content="Flutter Feature-First Modular Architecture Guide" />
-    <meta name="twitter:description" content="How to structure a Flutter app feature-first with modular packages. Folder structure, shared kernels, and boundary rules from a 50+ module production codebase." />
+    <meta name="twitter:description" content="How to structure a Flutter app feature-first with modular packages. Folder structure, shared kernels, and boundary rules from a 60+ module production codebase." />
     <meta name="twitter:image" content="https://bnsaed.com/hub-og/flutter.png" />
-    <meta name="twitter:image:alt" content="Abdelrahman Saed — Lead Mobile Engineer & Flutter Architect. 5M+ users, 99.9% crash-free, 75% faster releases." />
+    <meta name="twitter:image:alt" content="Abdelrahman Saed — Lead Mobile Engineer & Flutter Architect. 6M+ users, 99.9% crash-free, 75% faster releases." />
 
     <!-- Structured Data (JSON-LD)
          A single connected @graph with stable @id anchors (#person, #website,
@@ -74,7 +74,7 @@
          block on the homepage with the same graph plus the dynamic nodes
          (ProfilePage, the #brand Organization, FAQPage);
          this static copy is the identity baseline the SPA ships with. -->
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":["TechArticle","Article"],"headline":"Flutter Feature-First Modular Architecture","name":"Flutter Feature-First Modular Architecture","description":"How to structure a Flutter app feature-first with modular packages. Folder structure, shared kernels, and boundary rules from a 50+ module production codebase.","url":"https://bnsaed.com/flutter/guides/feature-modular/","inLanguage":"en","datePublished":"2026-08-10T00:00:00+00:00","dateModified":"2026-08-10T00:00:00+00:00","author":{"@type":"Person","@id":"https://bnsaed.com/#person","name":"Abdelrahman Saed","givenName":"Abdelrahman","familyName":"Saed","alternateName":["binSaed","bnsaed","Abdo Saed","AbdOo Saed","Abdelrahman Saeed","Abdulrahman Saed","Abdulrahman bin Saed","Abdulrahman bin Said","عبدالرحمن سعيد","عبد الرحمن سعيد","بن سعيد"],"url":"https://bnsaed.com/","image":"https://avatars.githubusercontent.com/u/33700292?v=4&s=512","jobTitle":"Lead Mobile Engineer","description":"Lead Mobile Engineer with 7+ years shipping production Flutter apps for iOS and Android to 5M+ users — Flutter, Dart, BLoC/Cubit, Clean Architecture, and release engineering.","disambiguatingDescription":"مهندس تطبيقات موبايل قيادي متخصص في تطوير تطبيقات Flutter لنظامي iOS و Android.","email":"me@bnsaed.com","worksFor":{"@type":"Organization","@id":"https://bnsaed.com/#istoria","name":"iStoria","url":"https://istoria.app/en"},"address":{"@type":"PostalAddress","addressLocality":"Cairo","addressCountry":"EG"},"knowsLanguage":["English","Arabic"],"sameAs":["https://github.com/binSaed","https://www.linkedin.com/in/binsaed/","https://www.youtube.com/@binSaed","https://stackoverflow.com/users/11001850/abdelrahman-saed","https://pub.dev/publishers/bnsaed.com/packages","https://x.com/bin____saed","https://www.facebook.com/bnSaed0","https://www.f6s.com/member/abdelrahman-saed","https://maps.google.com/?cid=17736961330806412399"]},"publisher":{"@type":"Organization","@id":"https://bnsaed.com/#brand","name":"Abdelrahman Saed","url":"https://bnsaed.com/","logo":{"@type":"ImageObject","url":"https://bnsaed.com/icon-512.png","width":512,"height":512},"sameAs":["https://github.com/binSaed","https://www.linkedin.com/in/binsaed/","https://www.youtube.com/@binSaed","https://stackoverflow.com/users/11001850/abdelrahman-saed","https://pub.dev/publishers/bnsaed.com/packages","https://x.com/bin____saed","https://www.facebook.com/bnSaed0","https://www.f6s.com/member/abdelrahman-saed","https://maps.google.com/?cid=17736961330806412399"]},"keywords":"Architecture","mainEntityOfPage":{"@type":"WebPage","@id":"https://bnsaed.com/flutter/guides/feature-modular/"}}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":["TechArticle","Article"],"headline":"Flutter Feature-First Modular Architecture","name":"Flutter Feature-First Modular Architecture","description":"How to structure a Flutter app feature-first with modular packages. Folder structure, shared kernels, and boundary rules from a 60+ module production codebase.","url":"https://bnsaed.com/flutter/guides/feature-modular/","inLanguage":"en","datePublished":"2026-08-10T00:00:00+00:00","dateModified":"2026-12-18T00:00:00+00:00","author":{"@type":"Person","@id":"https://bnsaed.com/#person","name":"Abdelrahman Saed","givenName":"Abdelrahman","familyName":"Saed","alternateName":["binSaed","bnsaed","Abdo Saed","AbdOo Saed","Abdelrahman Saeed","Abdulrahman Saed","Abdulrahman bin Saed","Abdulrahman bin Said","عبدالرحمن سعيد","عبد الرحمن سعيد","بن سعيد"],"url":"https://bnsaed.com/","image":"https://avatars.githubusercontent.com/u/33700292?v=4&s=512","jobTitle":"Lead Mobile Engineer","description":"Lead Mobile Engineer with 7+ years shipping production Flutter apps for iOS and Android to 6M+ users — Flutter, Dart, BLoC/Cubit, Clean Architecture, and release engineering.","disambiguatingDescription":"مهندس تطبيقات موبايل قيادي متخصص في تطوير تطبيقات Flutter لنظامي iOS و Android.","email":"me@bnsaed.com","worksFor":{"@type":"Organization","@id":"https://bnsaed.com/#istoria","name":"iStoria","url":"https://istoria.app/en"},"address":{"@type":"PostalAddress","addressLocality":"Cairo","addressCountry":"EG"},"knowsLanguage":["English","Arabic"],"sameAs":["https://github.com/binSaed","https://www.linkedin.com/in/binsaed/","https://www.youtube.com/@binSaed","https://stackoverflow.com/users/11001850/abdelrahman-saed","https://pub.dev/publishers/bnsaed.com/packages","https://x.com/bin____saed","https://www.facebook.com/bnSaed0","https://www.f6s.com/member/abdelrahman-saed","https://maps.google.com/?cid=17736961330806412399"]},"publisher":{"@type":"Organization","@id":"https://bnsaed.com/#brand","name":"Abdelrahman Saed","url":"https://bnsaed.com/","logo":{"@type":"ImageObject","url":"https://bnsaed.com/icon-512.png","width":512,"height":512},"sameAs":["https://github.com/binSaed","https://www.linkedin.com/in/binsaed/","https://www.youtube.com/@binSaed","https://stackoverflow.com/users/11001850/abdelrahman-saed","https://pub.dev/publishers/bnsaed.com/packages","https://x.com/bin____saed","https://www.facebook.com/bnSaed0","https://www.f6s.com/member/abdelrahman-saed","https://maps.google.com/?cid=17736961330806412399"]},"keywords":"Architecture","mainEntityOfPage":{"@type":"WebPage","@id":"https://bnsaed.com/flutter/guides/feature-modular/"}}</script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://bnsaed.com/"},{"@type":"ListItem","position":2,"name":"Flutter Reference","item":"https://bnsaed.com/flutter/"},{"@type":"ListItem","position":3,"name":"Flutter Feature-First Modular Architecture","item":"https://bnsaed.com/flutter/guides/feature-modular/"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"When should I split features into separate Dart packages?","acceptedAnswer":{"@type":"Answer","text":"Start with feature directories inside a single app package. Extract into packages (via Melos or similar) only when you have 20+ features and the boundaries are stable enough that package-level dependency enforcement is worth the build-complexity cost. Compiler-enforced boundaries are valuable but premature splitting slows iteration."}},{"@type":"Question","name":"How do features communicate without importing each other?","acceptedAnswer":{"@type":"Answer","text":"Three ways: shared abstract contracts in core/ or shared/ that both features depend on (implemented by one, called by the other through DI), named routes for navigation (features call route names, not each other's widgets), and sparingly, an event bus for truly decoupled notifications."}},{"@type":"Question","name":"What goes in core/ vs. shared/?","acceptedAnswer":{"@type":"Answer","text":"core/ holds framework-level concerns: the network client, DI container, router, theme, error handling. shared/ holds cross-feature domain concepts (like the User entity) and reusable UI components. The rule: core/ has no business logic and never imports from features/. shared/ may hold shared business entities but also never imports from features/."}}]}</script>
 
@@ -110,9 +110,9 @@
     <link rel="icon" type="image/png" sizes="512x512" href="/icon-512.png" />
     <link rel="apple-touch-icon" href="/icon-192.png" />
     <link rel="manifest" href="/site.webmanifest" />
-    <script type="module" crossorigin src="/assets/index-D15137nr.js"></script>
+    <script type="module" crossorigin src="/assets/index-CNbNM4G-.js"></script>
     <link rel="modulepreload" crossorigin href="/assets/react-vendor-B2qPguBR.js">
-    <link rel="stylesheet" crossorigin href="/assets/index-BN7S2TgY.css">
+    <link rel="stylesheet" crossorigin href="/assets/index-Bet3j2jp.css">
       <style id="prerender-fallback">
 #root .prerender-content{min-height:100vh;background:#f4eddd;color:#211c17;font-family:Georgia,'Times New Roman',serif;line-height:1.7}
 #root .prerender-content .pr-wrap{max-width:48rem;margin:0 auto;padding:3.5rem 1.5rem 5rem}
@@ -173,8 +173,11 @@
         <p><a href="/flutter/">← Flutter Reference</a></p>
         <h1>Flutter Feature-First Modular Architecture</h1>
         <p class="pr-tags">Architecture · Intermediate</p>
-        <p class="pr-muted">By Abdelrahman Saed — Lead Mobile Engineer. Last updated: 2026-08-10.</p>
-<p>Feature-first modular architecture is the difference between a Flutter codebase that scales and one that collapses under its own weight. At iStoria, we run 50+ modules across a 4-engineer squad. If everything lived in a flat <code>lib/</code> folder, nobody would be able to find anything, and every change would risk breaking an unrelated feature.</p>
+        <p class="pr-muted">By Abdelrahman Saed — Lead Mobile Engineer. Last updated: 2026-12-18.</p>
+        <h2>Quick answer</h2>
+<p><strong>Feature-first modular architecture groups each feature's presentation, domain and data code into one self-contained module, instead of splitting the app into global <code>models/</code>, <code>widgets/</code> and <code>repositories/</code> folders.</strong> Framework plumbing (networking, DI, routing, theme) lives in <code>core/</code>, cross-feature entities and widgets live in <code>shared/</code>, and features talk to each other only through barrel files or contracts, never each other's internals. Start with feature folders inside one app package, and extract them into Dart packages (for example with Melos) once you have 20+ features and stable boundaries. At iStoria this structure carries 60+ modules with a 4-engineer squad.</p>
+
+<p>Feature-first modular architecture is the difference between a Flutter codebase that scales and one that collapses under its own weight. At iStoria, we run 60+ modules across a 4-engineer squad. If everything lived in a flat <code>lib/</code> folder, nobody would be able to find anything, and every change would risk breaking an unrelated feature.</p>
 <p>Feature-first means the code is organized by <em>feature</em> (lesson, course, auth, profile), not by <em>type</em> (all models together, all widgets together, all repositories together). Each feature owns its own widgets, state, data, and domain. Features communicate through contracts, not through direct imports of each other's internals.</p>
 <p>The goal is blast-radius containment: a change inside the lesson feature should not require reading or modifying the course feature. This guide shows the pattern we use to achieve that at scale.</p>
 
@@ -199,8 +202,8 @@
 <li><strong>Navigation via routing</strong> — features do not push each other's widgets directly. They call a route name registered in the core router. This decouples features from each other's widget trees.</li>
 <li><strong>Event-based</strong> — for loose coupling, a simple event bus or stream can work, but use sparingly. Over-reliance on events makes the data flow impossible to trace.</li>
 </ol>
-<h2>Managing 50+ Modules</h2>
-<p>At iStoria's scale (50+ modules, 5M+ users), feature-first modular architecture is survival. The key practices:</p>
+<h2>Managing 60+ Modules</h2>
+<p>At iStoria's scale (60+ modules, 6M+ users), feature-first modular architecture is survival. The key practices:</p>
 <ul>
 <li>Each feature has an owner. When a bug appears in the lesson flow, there is exactly one engineer who knows that feature cold.</li>
 <li>Features are independently testable. Each feature has its own test directory testing its BLoC, repository, and widgets in isolation.</li>
@@ -352,12 +355,20 @@ final appRouter = GoRouter(
         </ul>
         <h2>Related case studies</h2>
         <ul>
-          <li><a href="/case-studies/istoria/">Scaling iStoria: Offline-First Architecture for 5M+ Learners</a></li>
+          <li><a href="/case-studies/istoria/">Scaling iStoria: Offline-First Architecture for 6M+ Learners</a></li>
         </ul>
         <h2>Package picks</h2>
         <ul>
-          <li><a href="/flutter/best/navigation/">Best Flutter Navigation Packages</a></li>
-          <li><a href="/flutter/best/i18n/">Best Flutter Internationalization Packages</a></li>
+          <li><a href="/flutter/best/state-management/">Best Flutter State Management Packages</a></li>
+          <li><a href="/flutter/best/dependency-injection/">Best Flutter Dependency Injection Packages</a></li>
+        </ul>
+        <h2>More architecture guides</h2>
+        <ul>
+          <li><a href="/flutter/guides/offline-first-guide/">How to Build Offline-First Flutter Apps</a></li>
+          <li><a href="/flutter/guides/repository-pattern-guide/">Flutter Repository Pattern: A Practical Guide</a></li>
+          <li><a href="/flutter/guides/dependency-injection-guide/">Flutter Dependency Injection: Provider, get_it, injectable</a></li>
+          <li><a href="/flutter/guides/bloc-architecture/">Flutter BLoC Architecture: Structuring Events, States &amp; Logic</a></li>
+          <li><a href="/flutter/">All comparisons, guides and definitions — Flutter Reference</a></li>
         </ul>
         <h2>FAQ</h2>
         <h3>When should I split features into separate Dart packages?</h3>
@@ -370,6 +381,7 @@ final appRouter = GoRouter(
         <hr />
         <p class="pr-muted"><strong>Available for hire.</strong> Abdelrahman Saed is a Lead Mobile Engineer (Flutter) — open to full-time, fractional, contract, or advisory work. <a href="/hire/">Hire me →</a></p>
         <p class="pr-muted"><a href="https://calendly.com/bnsaed/meet">Book a 20-minute call</a> · <a href="https://bnsaed.com/CV/cv.pdf">Download the CV (PDF)</a> · <a href="/hire/">See how I work</a></p>
+        <p class="pr-muted">Explore: <a href="/flutter/">Flutter Reference — glossary, comparisons &amp; guides</a> · <a href="/articles/">Articles</a> · <a href="/case-studies/">Case studies</a> · <a href="/projects/">Projects</a></p>
       </div>
     </div></div>
   </body>

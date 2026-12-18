@@ -69,7 +69,7 @@ I wrote about the guardrail half of this at length in the **[Self-Driving Repo](
 
 ## Results
 
-- A small squad shipping **weekly** into a 50+ module app at a **99.9% crash-free** rate.
+- A small squad shipping **weekly** into a 60+ module app at a **99.9% crash-free** rate.
 - An entire category of manual release work — rebasing, conflict-chasing, branch cleanup, QA reporting — taken **off people's plates** and done more reliably by CI than by hand.
 - Deploy decoupled from release: the team ships continuously and *chooses* when learners see something, instead of the store review being the release event.
 

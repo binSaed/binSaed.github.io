@@ -54,7 +54,7 @@
     <meta property="og:image" content="https://bnsaed.com/hub-og/flutter.png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="Abdelrahman Saed — Lead Mobile Engineer & Flutter Architect. 5M+ users, 99.9% crash-free, 75% faster releases." />
+    <meta property="og:image:alt" content="Abdelrahman Saed — Lead Mobile Engineer & Flutter Architect. 6M+ users, 99.9% crash-free, 75% faster releases." />
     <meta property="og:site_name" content="Abdelrahman Saed" />
 
     <!-- Twitter -->
@@ -65,7 +65,7 @@
     <meta name="twitter:title" content="What is Sentry for Flutter? Crash Monitoring Guide" />
     <meta name="twitter:description" content="Sentry is a crash monitoring and performance tracing platform for Flutter apps. Learn how it captures Dart and native crashes, performance traces, and session replays." />
     <meta name="twitter:image" content="https://bnsaed.com/hub-og/flutter.png" />
-    <meta name="twitter:image:alt" content="Abdelrahman Saed — Lead Mobile Engineer & Flutter Architect. 5M+ users, 99.9% crash-free, 75% faster releases." />
+    <meta name="twitter:image:alt" content="Abdelrahman Saed — Lead Mobile Engineer & Flutter Architect. 6M+ users, 99.9% crash-free, 75% faster releases." />
 
     <!-- Structured Data (JSON-LD)
          A single connected @graph with stable @id anchors (#person, #website,
@@ -76,7 +76,7 @@
          this static copy is the identity baseline the SPA ships with. -->
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"DefinedTerm","name":"Sentry for Flutter","description":"Sentry is an error tracking and performance monitoring platform that captures unhandled exceptions, native crashes, and performance traces in real time. The Sentry Flutter SDK instruments Dart code, native iOS (Objective-C/Swift), and native Android (Kotlin/Java) layers, giving full-stack crash visibility in production.","url":"https://bnsaed.com/flutter/glossary/sentry-flutter/","inLanguage":"en","termCode":"Sentry for Flutter","isPartOf":{"@id":"https://bnsaed.com/#website"}}</script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://bnsaed.com/"},{"@type":"ListItem","position":2,"name":"Flutter Reference","item":"https://bnsaed.com/flutter/"},{"@type":"ListItem","position":3,"name":"Sentry for Flutter","item":"https://bnsaed.com/flutter/glossary/sentry-flutter/"}]}</script>
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is Sentry better than Firebase Crashlytics?","acceptedAnswer":{"@type":"Answer","text":"For Flutter specifically, Sentry has better Dart stack traces and richer performance tracing. Firebase Crashlytics is free, deeply integrated with Firebase, and sufficient for basic crash monitoring. At iStoria, we use Sentry. See our Sentry vs Firebase Crashlytics comparison."}},{"@type":"Question","name":"How much does Sentry cost?","acceptedAnswer":{"@type":"Answer","text":"Sentry has a free Developer tier (5,000 errors/month). Team and Business plans scale with event volume. For a 5M+ user app, expect to pay for the Business tier. Firebase Crashlytics is completely free, which is its main advantage."}}]}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is Sentry better than Firebase Crashlytics?","acceptedAnswer":{"@type":"Answer","text":"For Flutter specifically, Sentry has better Dart stack traces and richer performance tracing. Firebase Crashlytics is free, deeply integrated with Firebase, and sufficient for basic crash monitoring. At iStoria, we use Sentry. See our Sentry vs Firebase Crashlytics comparison."}},{"@type":"Question","name":"How much does Sentry cost?","acceptedAnswer":{"@type":"Answer","text":"Sentry has a free Developer tier (5,000 errors/month). Team and Business plans scale with event volume. For a 6M+ user app, expect to pay for the Business tier. Firebase Crashlytics is completely free, which is its main advantage."}}]}</script>
 
     <!-- Fonts: loaded from the document head (not CSS @import) so the browser
          discovers them immediately instead of after the CSS bundle downloads.
@@ -110,9 +110,9 @@
     <link rel="icon" type="image/png" sizes="512x512" href="/icon-512.png" />
     <link rel="apple-touch-icon" href="/icon-192.png" />
     <link rel="manifest" href="/site.webmanifest" />
-    <script type="module" crossorigin src="/assets/index-D15137nr.js"></script>
+    <script type="module" crossorigin src="/assets/index-CNbNM4G-.js"></script>
     <link rel="modulepreload" crossorigin href="/assets/react-vendor-B2qPguBR.js">
-    <link rel="stylesheet" crossorigin href="/assets/index-BN7S2TgY.css">
+    <link rel="stylesheet" crossorigin href="/assets/index-Bet3j2jp.css">
       <style id="prerender-fallback">
 #root .prerender-content{min-height:100vh;background:#f4eddd;color:#211c17;font-family:Georgia,'Times New Roman',serif;line-height:1.7}
 #root .prerender-content .pr-wrap{max-width:48rem;margin:0 auto;padding:3.5rem 1.5rem 5rem}
@@ -193,7 +193,7 @@
 <li><strong>Session replay</strong> — reproduces the exact user interaction that led to a crash.</li>
 <li><strong>Release tracking</strong> — every crash is tagged with the release version, so you know which release introduced it.</li>
 </ol>
-<p>At iStoria (5M+ users, 99.9% crash-free), Sentry is the first thing checked every morning. New crashes from the latest release are triaged within hours — before they become store reviews. PII is masked in Sentry events, and cleartext traffic is disabled so crash reports never contain sensitive data.</p>
+<p>At iStoria (6M+ users, 99.9% crash-free), Sentry is the first thing checked every morning. New crashes from the latest release are triaged within hours — before they become store reviews. PII is masked in Sentry events, and cleartext traffic is disabled so crash reports never contain sensitive data.</p>
 
         <h2>When to use it</h2>
 <p><strong>Use Sentry when:</strong></p>
@@ -218,7 +218,7 @@
         </ul>
         <h2>Tradeoffs</h2>
         <ul>
-          <li>Pricing scales with events — a 5M+ user app generates a lot of events</li>
+          <li>Pricing scales with events — a 6M+ user app generates a lot of events</li>
           <li>SDK adds a small runtime overhead — particularly with performance tracing at 100% sample rate</li>
           <li>Dashboard complexity — the Sentry UI is powerful but not simple</li>
         </ul>
@@ -230,7 +230,7 @@
 
         <h2>Related case studies</h2>
         <ul>
-          <li><a href="/case-studies/istoria/">Scaling iStoria: Offline-First Architecture for 5M+ Learners</a></li>
+          <li><a href="/case-studies/istoria/">Scaling iStoria: Offline-First Architecture for 6M+ Learners</a></li>
         </ul>
         <h2>Package picks</h2>
         <ul>
@@ -240,11 +240,12 @@
         <h3>Is Sentry better than Firebase Crashlytics?</h3>
         <p>For Flutter specifically, Sentry has better Dart stack traces and richer performance tracing. Firebase Crashlytics is free, deeply integrated with Firebase, and sufficient for basic crash monitoring. At iStoria, we use Sentry. See our Sentry vs Firebase Crashlytics comparison.</p>
         <h3>How much does Sentry cost?</h3>
-        <p>Sentry has a free Developer tier (5,000 errors/month). Team and Business plans scale with event volume. For a 5M+ user app, expect to pay for the Business tier. Firebase Crashlytics is completely free, which is its main advantage.</p>
+        <p>Sentry has a free Developer tier (5,000 errors/month). Team and Business plans scale with event volume. For a 6M+ user app, expect to pay for the Business tier. Firebase Crashlytics is completely free, which is its main advantage.</p>
 
         <hr />
         <p class="pr-muted"><strong>Available for hire.</strong> Abdelrahman Saed is a Lead Mobile Engineer (Flutter) — open to full-time, fractional, contract, or advisory work. <a href="/hire/">Hire me →</a></p>
         <p class="pr-muted"><a href="https://calendly.com/bnsaed/meet">Book a 20-minute call</a> · <a href="https://bnsaed.com/CV/cv.pdf">Download the CV (PDF)</a> · <a href="/hire/">See how I work</a></p>
+        <p class="pr-muted">Explore: <a href="/flutter/">Flutter Reference — glossary, comparisons &amp; guides</a> · <a href="/articles/">Articles</a> · <a href="/case-studies/">Case studies</a> · <a href="/projects/">Projects</a></p>
       </div>
     </div></div>
   </body>

@@ -6,7 +6,7 @@
       "type": "skill-md",
       "description": "Overview of Abdelrahman Saed's portfolio site (bnsaed.com) — who he is, what's on the site, and how agents should retrieve structured data.",
       "url": "https://bnsaed.com/.well-known/agent-skills/site-overview/SKILL.md",
-      "digest": "sha256:e09c58bc95408a403b55649d8342cfbfceec58048d7d78484e78623c7c8bf52b"
+      "digest": "sha256:a8c0c8d15cc50af81dc97fda0b9842848cf4905cee8b0c272f2784334f231bf8"
     },
     {
       "name": "article-reader",

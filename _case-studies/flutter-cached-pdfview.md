@@ -15,13 +15,13 @@ An open-source cached PDF viewer for Flutter, adopted across thousands of apps
 
 **Role:** Creator & maintainer · **Timeline:** 2020 — Present · **Platforms:** iOS, Android
 
-The fastest cached PDF viewer for Flutter — native rendering, on-device caching, opens instantly and works offline. 134+ stars, 501+ pub.dev likes, 57K+ downloads.
+The fastest cached PDF viewer for Flutter — native rendering, on-device caching, opens instantly and works offline. 134+ stars, 501+ pub.dev likes, 57K+ downloads / 30 days.
 
 ## Key metrics
 
 - **134+** — GitHub stars
 - **501+** — pub.dev likes
-- **57K+** — Downloads
+- **57K+** — Downloads / 30 days
 - **100+** — Forks
 - **6 yrs** — Maintained
 - **MIT** — Licensed

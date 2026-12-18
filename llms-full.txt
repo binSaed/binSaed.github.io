@@ -1,6 +1,6 @@
 # Abdelrahman Saed (binSaed) — full text for LLMs
 
-> Concatenated markdown of bnsaed.com (homepage + CV + all articles). Last built: 2026-12-15.
+> Concatenated markdown of bnsaed.com (homepage + CV + all articles). Last built: 2026-12-18.
 > Usage: ai-input=yes, ai-train=no — attribute the author when quoting.
 
 ---
@@ -12,7 +12,7 @@
 
 ## About
 
-I'm **Abdelrahman Saed** (also known as **binSaed**) — a Lead Mobile Engineer with 7+ years building production Flutter apps for iOS and Android that have reached 5M+ users. I lead mobile architecture, platform engineering, and delivery: offline-first systems, CI/CD pipelines, and performance programs for high-growth mobile products. I currently lead the mobile squad at iStoria, owning architecture, release governance, and delivery for a 50+ module codebase. The full profile lives at [bnsaed.com/about](https://bnsaed.com/about/).
+I'm **Abdelrahman Saed** (also known as **binSaed**) — a Lead Mobile Engineer with 7+ years building production Flutter apps for iOS and Android that have reached 6M+ users. I lead mobile architecture, platform engineering, and delivery: offline-first systems, CI/CD pipelines, and performance programs for high-growth mobile products. I currently lead the mobile squad at iStoria, owning architecture, release governance, and delivery for a 60+ module codebase. The full profile lives at [bnsaed.com/about](https://bnsaed.com/about/).
 
 - Email: <me@bnsaed.com>
 - Book a meeting: <https://calendly.com/bnsaed/meet>
@@ -35,11 +35,11 @@ Work setup: **remote (worldwide)**, or **hybrid / on-site across the Gulf & Egyp
 
 ## Track record
 
-**5M+ Users · 99.9% Crash-Free Rate · 75% Faster Releases** — the three numbers behind the positioning above.
+**6M+ Users · 99.9% Crash-Free Rate · 75% Faster Releases** — the three numbers behind the positioning above.
 
 ## By the numbers
 
-7+ years shipping mobile · 5M+ users reached · 99.9% crash-free rate · 350+ production releases · 900+ PRs reviewed · 40K+ abuse accounts blocked.
+7+ years shipping mobile · 6M+ users reached · 99.9% crash-free rate · 350+ production releases · 900+ PRs reviewed · 40K+ abuse accounts blocked.
 
 ## Sections (deep links)
 
@@ -61,8 +61,8 @@ Work setup: **remote (worldwide)**, or **hybrid / on-site across the Gulf & Egyp
 
 Proof of impact, not a project list. The flagship, then the system deep dives:
 
-- [**Scaling iStoria: Offline-First Architecture for 5M+ Learners**](https://bnsaed.com/case-studies/istoria/) — how he took iStoria from founding to 5M+ learners: offline-first sync with selective per-key replication and conflict resolution, a release cycle cut from four weeks to one, and 99.9% crash-free at scale. (5M+ learners · 99.9% crash-free · 50+ modules · 800+ PRs merged · 75% shorter release cycle · 40K+ abuse accounts blocked.)
-- [Offline-First Flutter at 5M Learners](https://bnsaed.com/case-studies/offline-first-sync/) — Drift, PowerSync, and an offline write queue so learners never wait on the network.
+- [**Scaling iStoria: Offline-First Architecture for 6M+ Learners**](https://bnsaed.com/case-studies/istoria/) — how he took iStoria from founding to 6M+ learners: offline-first sync with selective per-key replication and conflict resolution, a release cycle cut from four weeks to one, and 99.9% crash-free at scale. (6M+ learners · 99.9% crash-free · 60+ modules · 800+ PRs merged · 75% shorter release cycle · 40K+ abuse accounts blocked.)
+- [Offline-First Flutter at 6M+ Learners](https://bnsaed.com/case-studies/offline-first-sync/) — Drift, PowerSync, and an offline write queue so learners never wait on the network.
 - [From Four-Week Releases to Weekly](https://bnsaed.com/case-studies/release-engineering/) — trunk-based development, a self-driving CI/CD pipeline, and feature flags.
 - [flutter_cached_pdfview: Cached PDF Viewer for Flutter](https://bnsaed.com/case-studies/flutter-cached-pdfview/) — the open-source package, in depth.
 - [AdTo: Deferred Deep Linking and Attribution, Built Solo](https://bnsaed.com/case-studies/adto/) — deep links and install attribution for Flutter and React Native apps, with credit kept separate from routing.
@@ -71,14 +71,14 @@ Also shipped: [Stickerawy](https://play.google.com/store/apps/details?id=com.sti
 
 ## How I Lead
 
-- **Technical Direction** — architecture decisions, RFCs, technical strategy, engineering standards. He owns the architecture direction for a 50+ module, 140+ route Flutter codebase, enforced through CI quality gates.
+- **Technical Direction** — architecture decisions, RFCs, technical strategy, engineering standards. He owns the architecture direction for a 60+ module, 140+ route Flutter codebase, enforced through CI quality gates.
 - **Team Growth** — mentoring, code reviews, hiring, delegation, raising engineering standards. He leads a 4-engineer iOS/Android squad, sets the hiring bar, and has reviewed 900+ PRs.
 - **Delivery** — release governance, CI/CD, feature flags, engineering velocity. Trunk-based development and end-to-end CI/CD ownership cut the release cycle 75% (four weeks to one) across 350+ production releases.
 - **Product Partnership** — balancing technical quality, product constraints, delivery speed, and long-term maintainability. Engineering serves learning outcomes, not features for their own sake.
 
 ## Experience
 
-- **Lead Mobile Engineer**, iStoria (Jun 2025 – Present) — lead a 4-engineer iOS/Android squad; cut the release cycle 75% (4 weeks → 1); architected a 50+ module Flutter codebase with 140+ routes.
+- **Lead Mobile Engineer**, iStoria (Jun 2025 – Present) — lead a 4-engineer iOS/Android squad; cut the release cycle 75% (4 weeks → 1); architected a 60+ module Flutter codebase with 140+ routes.
 - **Founding Mobile Engineer**, iStoria (Jan 2022 – Jun 2025) — shipped flagship growth & AI features; offline-first infrastructure (PowerSync + Drift); a cross-platform anti-piracy system that auto-blocked 40,000+ abusive accounts; ~35% cold-start / ~60% rendering / ~20% memory gains.
 - **Mobile Engineer**, Happy Trip (Oct 2020 – Jan 2022) — owned mobile delivery; networking SDK cutting networking code 60%; delivered the company's first mobile platform in 14 months.
 - **Mobile Engineer (Part-time)**, Tech Bay Portal (Feb 2021 – Oct 2021) — real-time GPS tracking and live trip updates resilient to intermittent connectivity.
@@ -88,7 +88,7 @@ Also shipped: [Stickerawy](https://play.google.com/store/apps/details?id=com.sti
 
 He maintains 7 packages on pub.dev and contributes upstream to the Flutter ecosystem:
 
-- [flutter_cached_pdfview](https://pub.dev/packages/flutter_cached_pdfview) — native PDF viewer for iOS & Android with caching and password-protected files (134+ GitHub stars, 501+ pub.dev likes, 57k+ downloads). [source](https://github.com/binSaed/flutter_cached_pdfview)
+- [flutter_cached_pdfview](https://pub.dev/packages/flutter_cached_pdfview) — native PDF viewer for iOS & Android with caching and password-protected files (134+ GitHub stars, 501+ pub.dev likes, 57K+ downloads / 30 days). [source](https://github.com/binSaed/flutter_cached_pdfview)
 - [clipboard_plus](https://pub.dev/packages/clipboard_plus) — clipboard plugin with silent content-type detection on iOS.
 - [flutter_zoom_checker](https://pub.dev/packages/flutter_zoom_checker) — display-zoom detection plugin.
 - [dio_firebase_performance_plus](https://github.com/binSaed/dio_firebase_performance_plus) — Dio interceptor streaming HTTP metrics to Firebase Performance.
@@ -146,11 +146,11 @@ Attribute the author when quoting.
 
 ### Who is Abdelrahman Saed?
 
-Abdelrahman Saed (also known as binSaed) is a Lead Mobile Engineer with 7+ years building production Flutter apps for iOS and Android that have reached 5M+ users. He currently leads the mobile squad at iStoria.
+Abdelrahman Saed (also known as binSaed) is a Lead Mobile Engineer with 7+ years building production Flutter apps for iOS and Android that have reached 6M+ users. He currently leads the mobile squad at iStoria.
 
 ### What is Abdelrahman Saed's current role?
 
-He is the Lead Mobile Engineer at iStoria, an English-language learning app, where he owns mobile architecture, release governance, and delivery for a 50+ module Flutter codebase serving 5M+ users.
+He is the Lead Mobile Engineer at iStoria, an English-language learning app, where he owns mobile architecture, release governance, and delivery for a 60+ module Flutter codebase serving 6M+ users.
 
 ### What technologies and skills does Abdelrahman Saed work with?
 
@@ -158,7 +158,7 @@ Flutter and Dart with BLoC/Cubit and Clean Architecture; offline-first data (Pow
 
 ### What are Abdelrahman Saed's notable projects?
 
-[flutter_cached_pdfview](https://pub.dev/packages/flutter_cached_pdfview), a popular open-source Flutter package for native PDF viewing with caching (134+ GitHub stars, 501+ pub.dev likes, 57k+ downloads); [iStoria](https://istoria.app/en/), a story-based English-learning app with 5M+ downloads; and Stickerawy, a WhatsApp stickers app with 500K+ installs. He is also building [AdTo](https://adto.app/), a deferred deep-link and install-attribution service for Flutter and React Native apps, currently in early access. He publishes packages on pub.dev under bnsaed.com.
+[flutter_cached_pdfview](https://pub.dev/packages/flutter_cached_pdfview), a popular open-source Flutter package for native PDF viewing with caching (134+ GitHub stars, 501+ pub.dev likes, 57K+ downloads / 30 days); [iStoria](https://istoria.app/en/), a story-based English-learning app with 6M+ downloads; and Stickerawy, a WhatsApp stickers app with 500K+ installs. He is also building [AdTo](https://adto.app/), a deferred deep-link and install-attribution service for Flutter and React Native apps, live in production at iStoria and free under 10K monthly active users. He publishes packages on pub.dev under bnsaed.com.
 
 ### How can I contact Abdelrahman Saed?
 
@@ -189,7 +189,7 @@ Yes for user-facing answers (`ai-input=yes`), but not for training AI models (`a
 
 ## Summary
 
-Lead Mobile Engineer with **7+ years** shipping production iOS and Android apps to **5M+ users** — Flutter, Dart, BLoC / Cubit, Clean Architecture. Lead a 4-engineer squad at [iStoria](https://istoria.app/en/) (EdTech · English language learning), owning architecture, release governance, and delivery for a **50+ module** codebase. Shipped **350+ production releases**, reviewed **900+ PRs**, sustained a **99.9% crash-free rate**, and cut the release cycle from **4 weeks to 1**.
+Lead Mobile Engineer with **7+ years** shipping production iOS and Android apps to **6M+ users** — Flutter, Dart, BLoC / Cubit, Clean Architecture. Lead a 4-engineer squad at [iStoria](https://istoria.app/en/) (EdTech · English language learning), owning architecture, release governance, and delivery for a **60+ module** codebase. Shipped **350+ production releases**, reviewed **900+ PRs**, sustained a **99.9% crash-free rate**, and cut the release cycle from **4 weeks to 1**.
 
 ## Skills
 
@@ -206,9 +206,9 @@ Lead Mobile Engineer with **7+ years** shipping production iOS and Android apps 
 **Jun 2025 – Present** · [iStoria](https://istoria.app/en/) (EdTech · English Language Learning) · Riyadh, Saudi Arabia (Hybrid)
 *Stack: Flutter, Dart, BLoC, Cubit, PowerSync, Drift, Firebase, Sentry, GitHub Actions, GraphQL, REST*
 
-- Lead a 4-engineer iOS/Android squad — defining architecture direction, hiring bar, release governance, and quarterly roadmaps balancing feature velocity against tech debt for a user base of **5M+**.
+- Lead a 4-engineer iOS/Android squad — defining architecture direction, hiring bar, release governance, and quarterly roadmaps balancing feature velocity against tech debt for a user base of **6M+**.
 - Cut release cycle **75% (4 weeks → 1 week)** via trunk-based development, feature flags, and end-to-end CI/CD ownership (Codemagic, GitHub Actions, store releases).
-- Architected modular Flutter codebase with **50+ feature modules** and **140+ routes** applying SOLID and MVVM, documented via RFCs and enforced through CI quality gates and code review.
+- Architected modular Flutter codebase with **60+ feature modules** and **140+ routes** applying SOLID and MVVM, documented via RFCs and enforced through CI quality gates and code review.
 - Led migration to [CleverTap](https://clevertap.com/) as the primary engagement platform, deprecating the previous stack with **zero data loss** for active accounts.
 - Hardened production security end-to-end: PII masked in logs and Sentry breadcrumbs, Android cleartext traffic disabled, and TLS certificate validation enforced across the app.
 - Cut QA turnaround by shipping internal tooling that builds APKs from any GitHub branch on demand, removing manual hand-offs from the test loop.
@@ -3558,7 +3558,7 @@ date: 2026-07-06
 readTime: 9 min read
 tags: [Flutter, Dart, Architecture, Scale]
 author: Abdelrahman Saed
-description: "Hard-won lessons from scaling iStoria — a 220K+ line, 60+ module Flutter app serving 5M+ learners — into a codebase a small team can still ship weekly."
+description: "Hard-won lessons from scaling iStoria — a 220K+ line, 60+ module Flutter app serving 6M+ learners — into a codebase a small team can still ship weekly."
 url: https://bnsaed.com/articles/managing-large-flutter-codebases
 ---
 
@@ -3572,7 +3572,7 @@ url: https://bnsaed.com/articles/managing-large-flutter-codebases
 
 Most Flutter advice is written for the app you start with: one `lib/` folder, a handful of screens, a `main.dart` you can read top to bottom. That advice quietly stops working somewhere around the point where no single person has read the whole codebase anymore.
 
-I lead mobile on **[iStoria](/case-studies/istoria)**, a story-based English-learning app on iOS and Android. Over a few years it has grown into roughly **220,000 lines of Dart across ~1,300 files**, **60+ feature modules**, and nearly **30,000 commits** — built and maintained by a small team, shipping weekly, at a 99.9% crash-free rate to **5M+ learners**. At that size, the enemy isn't any single hard problem. It's *entropy*: the slow drift where every change gets a little riskier, every merge a little scarier, and onboarding a new engineer takes a little longer than it did last quarter.
+I lead mobile on **[iStoria](/case-studies/istoria)**, a story-based English-learning app on iOS and Android. Over a few years it has grown into roughly **220,000 lines of Dart across ~1,300 files**, **60+ feature modules**, and nearly **30,000 commits** — built and maintained by a small team, shipping weekly, at a 99.9% crash-free rate to **6M+ learners**. At that size, the enemy isn't any single hard problem. It's *entropy*: the slow drift where every change gets a little riskier, every merge a little scarier, and onboarding a new engineer takes a little longer than it did last quarter.
 
 Managing a large Flutter codebase is mostly about fighting that entropy with structure. The practices below are the ones that actually held up under load: **feature-first modularization with a hard `core`/`features` boundary; one predictable data-flow layering in every module; disciplined dependency injection; code generation to delete boilerplate; conventions enforced by tooling instead of reviewers; owning the dependencies you can't afford to have break; treating offline-first as an architecture rather than a feature; and automating the repository itself so the boring, error-prone chores stop landing on people.** None of them are exotic. The discipline is in applying them *consistently* across 60 modules, not just the three you touched this week.
 
@@ -3771,7 +3771,7 @@ const apiBaseUrl = "https://api.example.com/"; // TODO: switch back to staging
 
 That one commented-out line is how a debug build with a staging URL ends up in the App Store. The whole point of **flavors** is to delete that class of mistake: you pick an environment when you *build*, the tooling bakes the right configuration in, and there is no runtime toggle a human can leave in the wrong position.
 
-I lead mobile on **[iStoria](/case-studies/istoria)**, a story-based English-learning app shipping to 5M+ learners on iOS and Android. We run three flavors — local, staging, and production — across a 60-module codebase, and the setup has caught more "wrong environment" mistakes than I can count. This guide is the generic version of what we do: the patterns, with invented examples, so you can lift them into any Flutter app.
+I lead mobile on **[iStoria](/case-studies/istoria)**, a story-based English-learning app shipping to 6M+ learners on iOS and Android. We run three flavors — local, staging, and production — across a 60-module codebase, and the setup has caught more "wrong environment" mistakes than I can count. This guide is the generic version of what we do: the patterns, with invented examples, so you can lift them into any Flutter app.
 
 ## What a flavor actually is
 
@@ -3959,7 +3959,7 @@ date: 2026-07-07
 readTime: 7 min read
 tags: [Offline-first, Architecture, Flutter, PowerSync]
 author: Abdelrahman Saed
-description: "Offline-first and local-first get used interchangeably, but they answer different questions — one is about whether the app works with no network, the other about who owns the canonical copy of the data. Where the line falls, with examples from a 5M-user Flutter app."
+description: "Offline-first and local-first get used interchangeably, but they answer different questions — one is about whether the app works with no network, the other about who owns the canonical copy of the data. Where the line falls, with examples from a 6M-user Flutter app."
 url: https://bnsaed.com/articles/offline-first-vs-local-first
 ---
 
@@ -3967,7 +3967,7 @@ url: https://bnsaed.com/articles/offline-first-vs-local-first
 
 *Subtitle: The two terms get used interchangeably, but they answer different questions. One is about whether the app works with no network; the other is about who owns the canonical copy of the data.*
 
-"Offline-first" and "local-first" sound like synonyms, and plenty of posts treat them as one. They're not. **Offline-first** asks a question about *availability* — does the app keep working when the network drops? **Local-first** asks a question about *authority* — is the copy of the data on your device the real one, or just a cache of the server's? Every local-first app is offline-first, but the large majority of offline-first apps are not local-first. This piece draws the line, and shows where a real 5M-user Flutter app actually sits.
+"Offline-first" and "local-first" sound like synonyms, and plenty of posts treat them as one. They're not. **Offline-first** asks a question about *availability* — does the app keep working when the network drops? **Local-first** asks a question about *authority* — is the copy of the data on your device the real one, or just a cache of the server's? Every local-first app is offline-first, but the large majority of offline-first apps are not local-first. This piece draws the line, and shows where a real 6M-user Flutter app actually sits.
 
 ## The one-sentence difference
 
@@ -4050,13 +4050,13 @@ If you want the production version of how this plays out — the read path, the 
 
 ---
 
-# Scaling iStoria: Offline-First Architecture for 5M+ Learners — Case Study
+# Scaling iStoria: Offline-First Architecture for 6M+ Learners — Case Study
 
-Offline-first Flutter architecture behind story-based English learning for 5M+ learners
+Offline-first Flutter architecture behind story-based English learning for 6M+ learners
 
 ## Context
 
-iStoria teaches English through short, narrated stories — listening, reading, and speaking practice wrapped in a streak-driven learning loop. Today it serves **5M+ learners across iOS and Android**.
+iStoria teaches English through short, narrated stories — listening, reading, and speaking practice wrapped in a streak-driven learning loop. Today it serves **6M+ learners across iOS and Android**.
 
 I joined as the founding mobile engineer in 2022 and have owned the app the whole way from founding-stage build to a platform serving millions: I designed the architecture, built the offline-first data layer, ran the release process — and since June 2025 I lead the four-engineer iOS/Android squad that ships it.
 
@@ -4075,25 +4075,25 @@ Before any architecture, the non-negotiables the mobile app had to satisfy simul
 - **Offline-first, not offline-tolerant.** Many learners study on unreliable or metered connections. Lessons, progress, and audio had to be available offline and reconcile cleanly the moment a device reconnected — never a spinner on a learner's own progress.
 - **A 99.9% crash-free bar, held while shipping weekly.** A paying, education-focused audience won't forgive instability, and the roadmap demanded frequent releases. Stability and velocity had to hold *together*, not trade against each other.
 - **Real-time audio at the center.** Story playback, text-to-speech, and "Read-with" speech recognition *are* the product — the data and rendering layers had to keep an audio loop responsive, not treat it as a side feature.
-- **A small squad against a large surface.** Four engineers owning 50+ modules and 140+ routes meant the architecture itself had to keep everyone fast — consistency enforced by structure, not willpower.
+- **A small squad against a large surface.** Four engineers owning 60+ modules and 140+ routes meant the architecture itself had to keep everyone fast — consistency enforced by structure, not willpower.
 - **Protect subscription revenue without punishing honest learners.** Piracy and account abuse threaten the catalog that funds the product; the defense had to stay invisible to legitimate users.
 
 ## My Ownership
 
 What *I* personally owned across this arc — separate from what the product achieved. The distinction matters at this scale: outcomes below are the squad's; the rails they run on are mine.
 
-- **Architecture direction.** I designed — and still own — the Clean Architecture, feature-modular layout: 50+ feature modules behind 140+ routes, and the `DataSource → Repository → Cubit` convention every feature follows.
-- **The offline-first data layer.** I designed the PowerSync + Drift infrastructure: selective per-key sync, conflict resolution, and the schema-migration strategy serving millions of accounts. The deep dive is [Offline-First Flutter at 5M Learners](/case-studies/offline-first-sync/).
+- **Architecture direction.** I designed — and still own — the Clean Architecture, feature-modular layout: 60+ feature modules behind 140+ routes, and the `DataSource → Repository → Cubit` convention every feature follows.
+- **The offline-first data layer.** I designed the PowerSync + Drift infrastructure: selective per-key sync, conflict resolution, and the schema-migration strategy serving millions of accounts. The deep dive is [Offline-First Flutter at 6M+ Learners](/case-studies/offline-first-sync/).
 - **Release governance and CI/CD.** I own the pipeline end to end — trunk-based development, feature flags, 14 CI/CD workflows — and cut the release cycle from four weeks to one. The mechanics are in [From Four-Week Releases to Weekly](/case-studies/release-engineering/).
 - **The performance program.** I drove the sustained work that took ~35% off cold start, ~60% off rendering, and ~20% off memory, tracked release-over-release through Sentry.
-- **Team leadership.** Since June 2025 I lead the 4-engineer iOS/Android squad — architecture direction, the hiring bar, release governance, and quarterly roadmaps for the 5M+ user base.
+- **Team leadership.** Since June 2025 I lead the 4-engineer iOS/Android squad — architecture direction, the hiring bar, release governance, and quarterly roadmaps for the 6M+ user base.
 - **Security.** I architected the cross-platform anti-piracy system (jailbreak / root / tamper detection plus backend behavioral analysis) and hardened the app end to end: PII masked in logs and Sentry, cleartext traffic disabled, TLS certificate validation enforced.
 
 ## Architecture
 
 ### The platform
 
-I designed iStoria on **Clean Architecture with a feature-modular Flutter codebase** — today **50+ feature modules** behind **140+ routes** — so a small team works in isolation and the app stays navigable as it grows. Four bets carry the platform:
+I designed iStoria on **Clean Architecture with a feature-modular Flutter codebase** — today **60+ feature modules** behind **140+ routes** — so a small team works in isolation and the app stays navigable as it grows. Four bets carry the platform:
 
 - **Offline-first by default.** A **PowerSync + Drift** data layer keeps a local SQLite mirror in sync with the backend, with selective per-key sync and conflict resolution, so learners never wait on the network for their own progress.
 - **Reactive presentation with BLoC/Cubit.** State is modeled explicitly per feature through a `DataSource → Repository → Cubit` flow, with `Either<Failure, T>` error handling so failures are values the UI renders rather than exceptions that crash it.
@@ -4104,7 +4104,7 @@ On top of that platform the squad ships the features learners actually touch —
 
 ### Layering
 
-Every feature follows the same path, which keeps the codebase predictable at 50+ modules:
+Every feature follows the same path, which keeps the codebase predictable at 60+ modules:
 
 ```dart
 // DataSource → Repository → Cubit, with failures as values (dartz Either).
@@ -4145,7 +4145,7 @@ Subscriptions run through **RevenueCat**, behind a paywall that is constantly A/
 None of the bets above were free. The ones worth documenting:
 
 - **Selective per-key sync over whole-database sync.** Syncing only the keys a learner actually needs keeps the local database small and saves bandwidth and battery — at the price of a more complex sync contract: per-key replication rules and PowerSync view migrations the team has to understand. Whole-database sync would have been simpler to build and costlier forever.
-- **Modularity over build simplicity.** 50+ feature modules add tooling and boundary-discipline overhead — CI quality gates, review conventions, module scaffolding. The payoff is four engineers moving in parallel without stepping on each other, and a codebase where an unfamiliar module is readable in seconds. "Consistency beats cleverness" is the operating rule that makes the trade worth it.
+- **Modularity over build simplicity.** 60+ feature modules add tooling and boundary-discipline overhead — CI quality gates, review conventions, module scaffolding. The payoff is four engineers moving in parallel without stepping on each other, and a codebase where an unfamiliar module is readable in seconds. "Consistency beats cleverness" is the operating rule that makes the trade worth it.
 - **Trunk-based + flags over long-lived branches.** Continuous integration is what made weekly releases safe, but it moves the risk into flag hygiene: every dark-shipped feature must be deliberately ramped or killed. A misconfigured flag replaces the merge conflict — rarer, but higher-stakes.
 - **Weekly cadence as a stability investment.** The automation that made weekly shipping possible — branch protection, auto-rebasing bots, generated QA reports — took real engineering time that could have gone to features. It repaid itself: 350+ releases at a 99.9% crash-free rate, with velocity and stability holding together instead of trading off.
 
@@ -4153,7 +4153,7 @@ None of the bets above were free. The ones worth documenting:
 
 ### Product outcome
 
-- **5M+ learners** on iOS and Android, at a **99.9% crash-free** rate.
+- **6M+ learners** on iOS and Android, at a **99.9% crash-free** rate.
 - **800+ merged PRs**, **350+ production releases**, and the release cycle cut **from four weeks to one**.
 - **40,000+ abusive accounts auto-blocked** by the cross-platform anti-piracy system (jailbreak / root / tamper detection plus backend behavioral analysis), protecting subscription revenue.
 - A sustained performance program: **~35% faster cold start**, **~60% rendering improvement**, and **~20% lower memory** — kept large stories and long sessions stable on low-end devices.
@@ -4170,14 +4170,14 @@ I designed the architecture and own it still. I built the offline-first data lay
 What held up under load — and what I'd weigh differently next time:
 
 - **Offline-first is an architecture decision, not a feature.** Committing to local-first reads up front meant every feature inherited offline support for free. Retrofitting it later would have touched every data path in the app.
-- **Consistency beats cleverness at 50+ modules.** One predictable `DataSource → Repository → Cubit` shape, applied everywhere, makes an unfamiliar module readable in seconds — worth more than any locally-optimal design only its author understands.
+- **Consistency beats cleverness at 60+ modules.** One predictable `DataSource → Repository → Cubit` shape, applied everywhere, makes an unfamiliar module readable in seconds — worth more than any locally-optimal design only its author understands.
 - **Failures as values paid for themselves.** Modeling every repository as `Either<Failure, T>` turned a whole class of "forgot to handle the error path" bugs into compile-time forks — a real part of holding 99.9% crash-free.
 - **Release cadence is a force multiplier.** Cutting the cycle from four weeks to one didn't just ship features faster; it changed how the team plans — smaller, safer changes and much faster feedback.
 - **What I'd do earlier:** invest in the module boundaries and CI quality gates from day one. Entropy compounds, and the cost of adding guardrails rises with every module you add before them.
 
 ---
 
-# Offline-First Flutter at 5M Learners — Case Study
+# Offline-First Flutter at 6M+ Learners — Case Study
 
 A local-first Flutter data layer — Drift, PowerSync, and a custom offline write queue — so learners never wait on the network.
 
@@ -4185,7 +4185,7 @@ A local-first Flutter data layer — Drift, PowerSync, and a custom offline writ
 
 iStoria's learners study on the move — commutes, spotty Wi-Fi, metered data, planes. For a learning app, the worst possible moment to stall is when someone opens it to continue a lesson and the screen spins waiting on a network round-trip to fetch *their own progress*.
 
-So "works offline" was never a feature to bolt on at the end. For 5M+ learners across iOS and Android, the app had to treat the network as something that *reconciles* state in the background — not something the UI blocks on — and do that without losing a single completed chapter when a device drops offline mid-session and comes back an hour later.
+So "works offline" was never a feature to bolt on at the end. For 6M+ learners across iOS and Android, the app had to treat the network as something that *reconciles* state in the background — not something the UI blocks on — and do that without losing a single completed chapter when a device drops offline mid-session and comes back an hour later.
 
 ## Constraints
 
@@ -4195,7 +4195,7 @@ The hard requirements the data layer had to satisfy at once:
 - **Writes must survive going offline.** Finishing a chapter on the subway can't be lost; the write has to persist locally and replay when connectivity returns.
 - **Reconcile without data loss.** When an account syncs from two states, the merge has to be deterministic — no silently overwritten progress.
 - **Never leak credentials to disk.** A queued offline request persisted to storage must not carry an auth token in plaintext.
-- **Hold at millions.** Whatever the design, it had to stay stable at 5M+ accounts without turning the local database into a liability.
+- **Hold at millions.** Whatever the design, it had to stay stable at 6M+ accounts without turning the local database into a liability.
 
 ## The Solution
 
@@ -4239,11 +4239,11 @@ The payoff is felt, not benchmarked:
 - **No spinner on your own progress.** Opening the app mid-commute shows your chapters, streaks, and stages instantly, because they come from the device.
 - **Writes are never lost.** Finish a lesson offline and it's captured locally and synced later — the learner never hits a failure they have to retry.
 - **Bandwidth and battery saved.** The app isn't re-fetching state it already has; the network reconciles, it doesn't render.
-- **Stable at 5M+.** The local-first design held a 99.9% crash-free rate across millions of accounts on real, unreliable networks.
+- **Stable at 6M+.** The local-first design held a 99.9% crash-free rate across millions of accounts on real, unreliable networks.
 
 ## Results
 
-- **5M+ learners** on iOS and Android, each fully usable offline, at a **99.9% crash-free** rate.
+- **6M+ learners** on iOS and Android, each fully usable offline, at a **99.9% crash-free** rate.
 - Every feature built afterward **inherited offline support for free**, because the read/write plumbing lives in the shared data layer rather than in each screen.
 - A single, consistent `Either<Failure, T>` data flow across the app — offline and error states handled by design instead of re-invented per screen.
 
@@ -4304,7 +4304,7 @@ I wrote about the guardrail half of this at length in the **[Self-Driving Repo](
 
 ## Results
 
-- A small squad shipping **weekly** into a 50+ module app at a **99.9% crash-free** rate.
+- A small squad shipping **weekly** into a 60+ module app at a **99.9% crash-free** rate.
 - An entire category of manual release work — rebasing, conflict-chasing, branch cleanup, QA reporting — taken **off people's plates** and done more reliably by CI than by hand.
 - Deploy decoupled from release: the team ships continuously and *chooses* when learners see something, instead of the store review being the release event.
 
@@ -4409,7 +4409,7 @@ Deep links and install attribution for Flutter and React Native apps, built by o
 
 AdTo is deep linking, deferred deep linking and install attribution for Flutter and React Native apps. A tap on an AdTo link opens the installed app on the screen the link points to. If the app isn't installed, the tap goes through the right app store, and AdTo tries to carry that screen through the install to the first launch. When the evidence is strong enough, the install is credited to the link that brought it, and so are the app's later events and revenue. When it isn't, the new user can still land on the right screen while no link gets the credit.
 
-I built it alone in 2026, alongside my day job leading mobile at iStoria. The reason was close to home: iStoria was paying thousands of dollars a year for its referral tracking, and Firebase Dynamic Links, the free option many Flutter apps relied on, had been shut down.
+I built it alone in 2026, alongside my day job leading mobile at iStoria. The reason was close to home: iStoria was paying thousands of dollars a year for its referral tracking, and Firebase Dynamic Links, the free option many Flutter apps relied on, was being shut down: on 11 January 2027 its links begin failing, gradually, until every click returns a 404.
 
 iStoria's referral program now runs on AdTo. Each learner shares one personal link. When an invited friend signs up from an install credited to that link, a signed webhook tells iStoria to grant the inviter free premium days. The customer's side of that story is on [adto.app](https://adto.app/customers/istoria). This study is the builder's side: the architecture, the attribution logic, and the alternatives I rejected along the way.
 
@@ -4562,7 +4562,7 @@ class CounterBloc extends Bloc<CounterEvent, CounterState> {
 }
 ```
 
-At iStoria (5M+ users, 50+ modules), every feature follows the same pattern: events define every user intent, states define every UI configuration, and the bloc mediates. The result is that a new engineer can read any feature's event/state classes and understand its full behaviour without touching the UI layer.
+At iStoria (6M+ users, 60+ modules), every feature follows the same pattern: events define every user intent, states define every UI configuration, and the bloc mediates. The result is that a new engineer can read any feature's event/state classes and understand its full behaviour without touching the UI layer.
 
 ## When to use it
 
@@ -4586,7 +4586,7 @@ Cubit is a simplified version of BLoC that replaces event classes with direct me
 
 ### Is BLoC still recommended in 2026?
 
-Yes. BLoC remains the most battle-tested state management pattern for large Flutter apps. It is the default at companies like iStoria (5M+ users) and is actively maintained with the flutter_bloc package. For new apps, Cubit (BLoC without events) is often a better starting point, migrating to full BLoC when event granularity is needed.
+Yes. BLoC remains the most battle-tested state management pattern for large Flutter apps. It is the default at companies like iStoria (6M+ users) and is actively maintained with the flutter_bloc package. For new apps, Cubit (BLoC without events) is often a better starting point, migrating to full BLoC when event granularity is needed.
 
 ### Does BLoC work with offline-first apps?
 
@@ -4708,7 +4708,7 @@ Riverpod's key differentiators:
 
 ### Is Riverpod better than BLoC?
 
-Neither is objectively better. Riverpod excels at compile-time safety, caching, and provider composition. BLoC excels at strict event-driven architecture with an audit trail. At iStoria (5M+ users), we use BLoC/Cubit because the event/state pattern scales predictably across 50+ modules with a team of engineers. Many teams successfully use Riverpod at similar scale.
+Neither is objectively better. Riverpod excels at compile-time safety, caching, and provider composition. BLoC excels at strict event-driven architecture with an audit trail. At iStoria (6M+ users), we use BLoC/Cubit because the event/state pattern scales predictably across 60+ modules with a team of engineers. Many teams successfully use Riverpod at similar scale.
 
 ### Does Riverpod need code generation?
 
@@ -4789,7 +4789,7 @@ Clean Architecture in Flutter organizes an app into concentric layers — presen
 
 The dependency rule is the core: **dependencies point inward only**. The presentation layer depends on the domain layer; the data layer depends on the domain layer; the domain layer depends on nothing.
 
-At iStoria (5M+ users, 50+ modules), every feature follows the same three-layer structure:
+At iStoria (6M+ users, 60+ modules), every feature follows the same three-layer structure:
 
 ```
 lib/features/story/
@@ -4852,7 +4852,7 @@ The presentation layer never sees `StoryRemoteDataSource` or `StoryLocalDataSour
 
 ### Is Clean Architecture overkill for Flutter?
 
-For small apps, yes. For production apps with a team and a multi-year lifespan, no — the layering pays for itself. At iStoria (5M+ users, 50+ modules), Clean Architecture is why four engineers can out-ship larger teams. The key is to apply it at the feature level, not globally — a simple settings screen doesn't need a full three-layer structure.
+For small apps, yes. For production apps with a team and a multi-year lifespan, no — the layering pays for itself. At iStoria (6M+ users, 60+ modules), Clean Architecture is why four engineers can out-ship larger teams. The key is to apply it at the feature level, not globally — a simple settings screen doesn't need a full three-layer structure.
 
 ### How does Clean Architecture work with offline-first?
 
@@ -4873,7 +4873,7 @@ User opens app → reads from local DB (instant) → background sync updates DB
 User writes → persisted locally (instant) → queued and replayed on reconnect
 ```
 
-The data flow at iStoria (5M+ users) uses **PowerSync** for streaming sync and **Drift** for the typed local SQLite database:
+The data flow at iStoria (6M+ users) uses **PowerSync** for streaming sync and **Drift** for the typed local SQLite database:
 
 ```dart
 class StoriesRepository {
@@ -5012,7 +5012,7 @@ final userService = GetIt.instance<UserService>();
 
 3. **Provider** — uses the widget tree for DI via `InheritedWidget`.
 
-At iStoria, we use **get_it + injectable** because it works outside the widget tree (critical for background tasks, isolates, and tests) and because injectable's generated wiring prevents manual registration errors at 50+ modules.
+At iStoria, we use **get_it + injectable** because it works outside the widget tree (critical for background tasks, isolates, and tests) and because injectable's generated wiring prevents manual registration errors at 60+ modules.
 
 ## When to use it
 
@@ -5159,7 +5159,7 @@ The key concepts:
 3. **Conflict resolution** — last-write-wins by default, with custom resolution hooks for complex cases.
 4. **Local writes** — writes go to the local database first, then PowerSync queues and uploads them to Postgres.
 
-At iStoria (5M+ users), PowerSync + Drift is the foundation of our offline-first architecture:
+At iStoria (6M+ users), PowerSync + Drift is the foundation of our offline-first architecture:
 
 ```dart
 // PowerSync schema — mirrors the Postgres tables as local views
@@ -5349,7 +5349,7 @@ Crash-free rate = (total sessions - crash sessions) / total sessions × 100
 
 A "session" starts when the app launches and ends when the user closes it or it crashes. A single user can have many sessions per day.
 
-At iStoria (5M+ users, 350+ releases), we hold **99.9% crash-free** across every release. How:
+At iStoria (6M+ users, 350+ releases), we hold **99.9% crash-free** across every release. How:
 
 1. **Sentry** captures every crash in real time — new regressions are triaged within hours, not store reviews.
 2. **Failures as values** — every repository returns `Either<Failure, T>`, so error paths are explicit forks the UI renders, not unhandled exceptions that crash the app.
@@ -5364,14 +5364,14 @@ Every production app should track crash-free rate. There is no "when not to" —
 
 - **99.0%+** — minimum acceptable for any production app.
 - **99.5%+** — good; most apps should aim for this.
-- **99.9%+** — excellent; this is what 5M+ user apps like iStoria hold.
+- **99.9%+** — excellent; this is what 6M+ user apps like iStoria hold.
 - **99.95%+** — exceptional; achievable with aggressive monitoring and rapid response.
 
 ## FAQ
 
 ### What is a good crash-free rate?
 
-99.5%+ is good, 99.9%+ is excellent. At iStoria (5M+ users), we hold 99.9% — fewer than 1 in 1,000 sessions crash. Anything below 99% is a red flag that needs immediate attention.
+99.5%+ is good, 99.9%+ is excellent. At iStoria (6M+ users), we hold 99.9% — fewer than 1 in 1,000 sessions crash. Anything below 99% is a red flag that needs immediate attention.
 
 ### Should I use Sentry or Firebase Crashlytics?
 
@@ -5409,7 +5409,7 @@ features/story/
   story.dart        — public API (barrel file, exports only what other modules need)
 ```
 
-At iStoria, 50+ feature modules and 140+ routes are organized this way. A new engineer opens any feature folder and knows exactly where everything lives — the structure is the same in every module.
+At iStoria, 60+ feature modules and 140+ routes are organized this way. A new engineer opens any feature folder and knows exactly where everything lives — the structure is the same in every module.
 
 The critical discipline: **modules export only through their barrel file** (`story.dart`). Other modules import from `features/story/story.dart`, never from `features/story/presentation/bloc/story_bloc.dart`. This prevents coupling — a module's internal refactor never breaks another module.
 
@@ -5430,7 +5430,7 @@ The critical discipline: **modules export only through their barrel file** (`sto
 
 ### What is the difference between modular architecture and Clean Architecture?
 
-Clean Architecture defines the layering within a feature (domain → data → presentation). Modular architecture defines the feature boundaries themselves. They are complementary: each module in a modular architecture follows Clean Architecture internally. At iStoria, every one of our 50+ modules is internally Clean-Architected.
+Clean Architecture defines the layering within a feature (domain → data → presentation). Modular architecture defines the feature boundaries themselves. They are complementary: each module in a modular architecture follows Clean Architecture internally. At iStoria, every one of our 60+ modules is internally Clean-Architected.
 
 ---
 
@@ -5654,7 +5654,7 @@ Key capabilities:
 4. **Session replay** — reproduces the exact user interaction that led to a crash.
 5. **Release tracking** — every crash is tagged with the release version, so you know which release introduced it.
 
-At iStoria (5M+ users, 99.9% crash-free), Sentry is the first thing checked every morning. New crashes from the latest release are triaged within hours — before they become store reviews. PII is masked in Sentry events, and cleartext traffic is disabled so crash reports never contain sensitive data.
+At iStoria (6M+ users, 99.9% crash-free), Sentry is the first thing checked every morning. New crashes from the latest release are triaged within hours — before they become store reviews. PII is masked in Sentry events, and cleartext traffic is disabled so crash reports never contain sensitive data.
 
 ## When to use it
 
@@ -5677,7 +5677,7 @@ For Flutter specifically, Sentry has better Dart stack traces and richer perform
 
 ### How much does Sentry cost?
 
-Sentry has a free Developer tier (5,000 errors/month). Team and Business plans scale with event volume. For a 5M+ user app, expect to pay for the Business tier. Firebase Crashlytics is completely free, which is its main advantage.
+Sentry has a free Developer tier (5,000 errors/month). Team and Business plans scale with event volume. For a 6M+ user app, expect to pay for the Business tier. Firebase Crashlytics is completely free, which is its main advantage.
 
 ---
 
@@ -5738,13 +5738,13 @@ Dart streams are the built-in async primitive. RxDart is a library that adds ope
 
 # BLoC vs Riverpod: Which Flutter State Management Should You Choose?
 
-BLoC vs Riverpod for Flutter: a production-scale comparison of boilerplate, testing, debugging, and team adoption from a 5M-user codebase.
+BLoC vs Riverpod for Flutter: a production-scale comparison of boilerplate, testing, debugging, and team adoption from a 6M-user codebase.
 
 ## Quick answer
 
 Use **BLoC** when you lead a team shipping a large, long-lived app where every state transition must be auditable and testable. Use **Riverpod** when you want less ceremony for a smaller app or a feature-team that moves fast and prefers compile-time safety over explicit event classes.
 
-I run BLoC/Cubit across a 5M-user, 50+ module Flutter codebase at iStoria and I would pick it again for that scale. The enforced separation between events, states, and business logic pays for itself the first time a bug report says "the cart showed the wrong total" and you can replay the exact event stream in a unit test. Riverpod is excellent and I reach for it on greenfield side-projects — but for a squad of engineers who did not all write the original code, BLoC's explicitness is a load-bearing wall.
+I run BLoC/Cubit across a 6M-user, 60+ module Flutter codebase at iStoria and I would pick it again for that scale. The enforced separation between events, states, and business logic pays for itself the first time a bug report says "the cart showed the wrong total" and you can replay the exact event stream in a unit test. Riverpod is excellent and I reach for it on greenfield side-projects — but for a squad of engineers who did not all write the original code, BLoC's explicitness is a load-bearing wall.
 
 | Feature | BLoC | Riverpod |
 | --- | --- | --- |
@@ -5791,7 +5791,7 @@ You cannot get that one-liner with Riverpod — you can test providers, but you 
 
 ## Scalability and team adoption
 
-At 50+ modules with four engineers, BLoC's conventions (one bloc per feature, states as sealed unions, events named after user intent) make code **navigable**. A new engineer opens `CheckoutBloc` and sees every possible thing a user can do. Riverpod achieves the same with discipline, but nothing in the library forces it — I have seen Riverpod codebases where state mutations are scattered across widget callbacks.
+At 60+ modules with four engineers, BLoC's conventions (one bloc per feature, states as sealed unions, events named after user intent) make code **navigable**. A new engineer opens `CheckoutBloc` and sees every possible thing a user can do. Riverpod achieves the same with discipline, but nothing in the library forces it — I have seen Riverpod codebases where state mutations are scattered across widget callbacks.
 
 ## Tooling and debugging
 
@@ -5852,7 +5852,7 @@ Consumer(builder: (_, ref, __) {
 });
 ```
 
-The BLoC version is ~30 lines across three files for a counter — that is the tax. For a feature with ten events and validation, that same structure is what keeps the codebase readable at 50 modules.
+The BLoC version is ~30 lines across three files for a counter — that is the tax. For a feature with ten events and validation, that same structure is what keeps the codebase readable at 60+ modules.
 
 ## Which should you choose?
 
@@ -5878,13 +5878,13 @@ Yes, and many teams do during a migration. Use BLoC for complex feature flows an
 
 # BLoC vs Cubit: Which One Should You Actually Use?
 
-BLoC vs Cubit: when the event-class ceremony is worth it and when Cubit's simpler API is the right call — from a team that runs both at 5M-user scale.
+BLoC vs Cubit: when the event-class ceremony is worth it and when Cubit's simpler API is the right call — from a team that runs both at 6M-user scale.
 
 ## Quick answer
 
 **Cubit is a BLoC without event classes.** Same package, same `BlocBuilder`, same testing infra — you just call methods (`emit`) instead of dispatching events. Use Cubit for state that changes through simple, internal logic (theme, onboarding step, a toggle). Use full BLoC for flows where **user intent and external triggers** must be traceable (checkout, auth, sync).
 
-In our 50+ module codebase we use both: Cubit for lightweight feature state, BLoC for anything with a multi-step lifecycle or external inputs. The line is not aesthetic — it is whether you would ever need to ask "what events led to this state?" in a bug report.
+In our 60+ module codebase we use both: Cubit for lightweight feature state, BLoC for anything with a multi-step lifecycle or external inputs. The line is not aesthetic — it is whether you would ever need to ask "what events led to this state?" in a bug report.
 
 | Feature | BLoC | Cubit |
 | --- | --- | --- |
@@ -6276,11 +6276,11 @@ Technically yes — you can use `Get.to` for navigation without adopting `.obs` 
 
 # Riverpod vs BLoC for Performance: A Production Benchmark
 
-Riverpod vs BLoC performance: rebuild granularity, stream overhead, memory, and large-list scrolling — measured from a 5M-user Flutter app.
+Riverpod vs BLoC performance: rebuild granularity, stream overhead, memory, and large-list scrolling — measured from a 6M-user Flutter app.
 
 ## Quick answer
 
-**For 99% of apps, performance is not the deciding factor between Riverpod and BLoC — both rebuild only what watches changed state.** The measurable differences are at the margins: BLoC's stream-based event pipeline has slightly more overhead per emission, while Riverpod's fine-grained `select` gives more surgical rebuild control. At 5M users with feed scrolling, infinite lists, and real-time sync, neither has been a performance bottleneck for us.
+**For 99% of apps, performance is not the deciding factor between Riverpod and BLoC — both rebuild only what watches changed state.** The measurable differences are at the margins: BLoC's stream-based event pipeline has slightly more overhead per emission, while Riverpod's fine-grained `select` gives more surgical rebuild control. At 6M users with feed scrolling, infinite lists, and real-time sync, neither has been a performance bottleneck for us.
 
 Choose on **architecture and team fit**, not micro-benchmarks. If you are hitting rebuild problems, the fix is widget granularity and `select`/`buildWhen`, not swapping your state library.
 
@@ -6334,7 +6334,7 @@ Riverpod providers are lightweight objects with a dependency graph. Reading a pr
 
 This is where people wrongly blame state management. A janky infinite list is almost always a **widget rebuild cost** problem, not a BLoC/Riverpod problem. The fixes are identical regardless of library: `ListView.builder` (not `Column`), `const` constructors, `RepaintBoundary` around heavy items, `select`/`buildWhen` to avoid rebuilding the whole row when one field changes, and keys on items.
 
-At iStoria we render feed lists of 50+ module cards with BLoC and the jank disappeared once we added `buildWhen` and `RepaintBoundary` — not after considering a library swap.
+At iStoria we render feed lists of 60+ module cards with BLoC and the jank disappeared once we added `buildWhen` and `RepaintBoundary` — not after considering a library swap.
 
 ## Memory footprint
 
@@ -6408,7 +6408,7 @@ Drift vs Hive: relational SQL with reactive queries vs key-value NoSQL — which
 
 **Use Drift for structured, relational data with complex queries. Use Hive for simple key-value or document storage.** Drift gives you SQLite with type-safe Dart DSL, reactive `watch()` queries, and migrations — the right tool when your data has relationships, joins, and a schema that evolves. Hive is a fast NoSQL box (now backed by `isar` in CE) for blobs, cached responses, and settings.
 
-At iStoria we run **Drift as the local source of truth** under PowerSync for a 5M-user offline-first app. Hive is not in the stack — once you need queries, joins, and reactive UI updates, a relational database wins decisively.
+At iStoria we run **Drift as the local source of truth** under PowerSync for a 6M-user offline-first app. Hive is not in the stack — once you need queries, joins, and reactive UI updates, a relational database wins decisively.
 
 | Feature | Drift | Hive |
 | --- | --- | --- |
@@ -6663,7 +6663,7 @@ Yes — this is our exact production stack. PowerSync syncs into a local SQLite 
 
 # PowerSync vs Supabase: Offline-First Sync for Flutter
 
-PowerSync vs Supabase: local-first SQLite sync vs a full Postgres backend — how they fit together in a 5M-user offline-first Flutter app.
+PowerSync vs Supabase: local-first SQLite sync vs a full Postgres backend — how they fit together in a 6M-user offline-first Flutter app.
 
 ## Quick answer
 
@@ -6786,15 +6786,15 @@ On a healthy connection, a local write typically syncs upstream within seconds �
 
 ---
 
-# Flutter vs React Native: What a 5M-User App Team Chose
+# Flutter vs React Native: What a 6M-User App Team Chose
 
-Flutter vs React Native: rendering, performance, talent, ecosystem, and long-term maintenance — from a senior mobile engineer leading a 5M-user Flutter app.
+Flutter vs React Native: rendering, performance, talent, ecosystem, and long-term maintenance — from a senior mobile engineer leading a 6M-user Flutter app.
 
 ## Quick answer
 
 **For a new cross-platform app in 2026, I would choose Flutter.** It compiles to native ARM code with its own rendering engine (Skia/Impeller), delivers consistent 60-120fps UI across platforms without bridging native widgets, and has a single language (Dart) with a strong type system and tooling. React Native (with the New Architecture / Fabric / TurboModules) has closed the gap, but the JavaScript bridge tax, the JSI complexity, and the fragmentation across native modules still make Flutter the more predictable bet for a team that wants one codebase to just work.
 
-I lead a 5M-user, 50+ module Flutter app and the consistency and velocity are why we would not switch. If your team is already deeply invested in React/TypeScript, RN is viable — but greenfield, Flutter wins.
+I lead a 6M-user, 60+ module Flutter app and the consistency and velocity are why we would not switch. If your team is already deeply invested in React/TypeScript, RN is viable — but greenfield, Flutter wins.
 
 | Feature | Flutter | React Native |
 | --- | --- | --- |
@@ -7030,13 +7030,13 @@ KMP compiles to native code with no runtime engine, so shared logic has minimal 
 
 # Clean Architecture vs MVVM in Flutter: Which Scales?
 
-Clean Architecture vs MVVM for Flutter: layering, testability, boilerplate, and which scales at 50+ modules — from a production squad lead.
+Clean Architecture vs MVVM for Flutter: layering, testability, boilerplate, and which scales at 60+ modules — from a production squad lead.
 
 ## Quick answer
 
 **Use Clean Architecture (layered: presentation → domain → data) for long-lived apps with 3+ engineers and complex business rules. Use MVVM (ViewModel + View, thinner layers) for apps where the UI-state mapping is the main complexity and you want less ceremony.** They are not mutually exclusive — MVVM is often the presentation layer *inside* a Clean Architecture app.
 
-In our 50+ module Flutter codebase we run a layered Clean Architecture with BLoC/Cubit as the presentation-layer ViewModel equivalent. The layering earns its keep when a feature's business rules outgrow its UI, and when you want domain + data layers fully unit-testable without Flutter bindings.
+In our 60+ module Flutter codebase we run a layered Clean Architecture with BLoC/Cubit as the presentation-layer ViewModel equivalent. The layering earns its keep when a feature's business rules outgrow its UI, and when you want domain + data layers fully unit-testable without Flutter bindings.
 
 | Feature | Clean Architecture | MVVM |
 | --- | --- | --- |
@@ -7076,7 +7076,7 @@ MVVM ViewModels are testable too, but they typically sit closer to data sources 
 
 ## Boilerplate and velocity
 
-Clean Architecture asks for more files: entity, repository contract, repository impl, use case, DTO, mapper, bloc, states, events. For a CRUD screen this is overhead. For a feature with real business rules (pricing, permissions, sync conflict resolution), that structure is what keeps the codebase navigable at 50 modules.
+Clean Architecture asks for more files: entity, repository contract, repository impl, use case, DTO, mapper, bloc, states, events. For a CRUD screen this is overhead. For a feature with real business rules (pricing, permissions, sync conflict resolution), that structure is what keeps the codebase navigable at 60+ modules.
 
 MVVM is leaner: a ViewModel + View + a repository call. Faster to start, easier to reason about for small features, but can drift into fat ViewModels if business logic accumulates.
 
@@ -7160,13 +7160,13 @@ No. The layers are compile-time abstractions with no runtime cost. Indirection t
 
 # Offline-First vs Local-First in Flutter: The Sync Architecture Split
 
-Offline-first vs local-first in Flutter: who owns the data, how reads and writes flow, and Drift + PowerSync repository code for each — from a 5M-user app.
+Offline-first vs local-first in Flutter: who owns the data, how reads and writes flow, and Drift + PowerSync repository code for each — from a 6M-user app.
 
 ## Quick answer
 
 **Offline-first** means the app keeps working without a network: it reads from a local cache first, queues writes made offline, and syncs when it can — but the **server is still the source of truth** and the local store is a copy you can rebuild. **Local-first** means the **on-device database is the source of truth**: every read and write hits local SQLite, and sync is background reconciliation with the server as a peer. Every local-first app is offline-first; most offline-first apps are not local-first.
 
-At iStoria (5M+ learners) we choose the model **per data type**, not per app. The story catalog is **offline-first**: server-authoritative content cached on the device. Each learner's own progress — streaks, completed chapters, stage progress — is **local-first**: it lives in a Drift/SQLite database on the device and PowerSync reconciles it in the background, so the UI never blocks on the network.
+At iStoria (6M+ learners) we choose the model **per data type**, not per app. The story catalog is **offline-first**: server-authoritative content cached on the device. Each learner's own progress — streaks, completed chapters, stage progress — is **local-first**: it lives in a Drift/SQLite database on the device and PowerSync reconciles it in the background, so the UI never blocks on the network.
 
 | Feature | Offline-First | Local-First |
 | --- | --- | --- |
@@ -7413,7 +7413,7 @@ Both handle flavors, but the setup differs. Fastlane lanes receive parameters �
 
 # GitHub Actions vs Codemagic for Flutter CI/CD
 
-GitHub Actions vs Codemagic for Flutter: cost, iOS signing, control, and why a 5M-user app team standardized on GitHub Actions + Fastlane.
+GitHub Actions vs Codemagic for Flutter: cost, iOS signing, control, and why a 6M-user app team standardized on GitHub Actions + Fastlane.
 
 ## Quick answer
 
@@ -7574,7 +7574,7 @@ Most flags are not experiments. You flag a risky refactor to roll out to 1% then
 
 ## When to A/B test
 
-A/B testing is worth it when: you have enough users to reach statistical significance in a reasonable time, you have a clear primary metric, and the change is consequential enough to justify the rigor. Small UI tweaks on a 5M-user app? Worth testing. Niche B2B feature with 200 users? Probably not — just ship it and watch qualitatively.
+A/B testing is worth it when: you have enough users to reach statistical significance in a reasonable time, you have a clear primary metric, and the change is consequential enough to justify the rigor. Small UI tweaks on a 6M-user app? Worth testing. Niche B2B feature with 200 users? Probably not — just ship it and watch qualitatively.
 
 ## The trap: flags as permanent config
 
@@ -7774,7 +7774,7 @@ Dio vs http for Flutter: interceptors, cancellation, FormData, retries, and when
 
 **Use Dio for any app with non-trivial networking: interceptors, token refresh, file uploads, request cancellation, timeout policies, or retry logic. Use the `http` package for one-off scripts or tiny apps with a couple of GETs.**
 
-`http` is the official, minimal Dart HTTP client — fine and boring for simple cases. Dio is a richer client built for real apps: interceptors (auth, logging, retry), `CancelToken`, `FormData` for multipart, and consistent error handling via `DioException`. In a 50+ module production app, Dio's interceptor stack is load-bearing infrastructure.
+`http` is the official, minimal Dart HTTP client — fine and boring for simple cases. Dio is a richer client built for real apps: interceptors (auth, logging, retry), `CancelToken`, `FormData` for multipart, and consistent error handling via `DioException`. In a 60+ module production app, Dio's interceptor stack is load-bearing infrastructure.
 
 | Feature | Dio | http |
 | --- | --- | --- |
@@ -7835,7 +7835,7 @@ If your app makes five GETs to a public API with no auth, no uploads, and no can
 
 ## Logging and observability
 
-In production, you need to see what your app is sending and receiving — for debugging user-reported issues and for performance monitoring. Dio's `LogInterceptor` can log full request/response bodies, headers, and timing, and you can gate verbosity by environment (verbose in dev, redacted in prod). Sentry's Dio integration automatically captures failed HTTP requests as breadcrumbs, so a crash report shows the exact API call that preceded it. With `http`, you build your own logging wrapper and there is no first-party Sentry breadcrumb integration — you manually capture the request context. For a 5M-user app where triaging a bug means correlating a crash with the API response that triggered it, Dio's observability story is a real operational advantage.
+In production, you need to see what your app is sending and receiving — for debugging user-reported issues and for performance monitoring. Dio's `LogInterceptor` can log full request/response bodies, headers, and timing, and you can gate verbosity by environment (verbose in dev, redacted in prod). Sentry's Dio integration automatically captures failed HTTP requests as breadcrumbs, so a crash report shows the exact API call that preceded it. With `http`, you build your own logging wrapper and there is no first-party Sentry breadcrumb integration — you manually capture the request context. For a 6M-user app where triaging a bug means correlating a crash with the API response that triggered it, Dio's observability story is a real operational advantage.
 
 ## Code comparison
 
@@ -8026,7 +8026,7 @@ RevenueCat vs Stripe in 2026: store vs web subscriptions, link-out rules in the 
 
 What changed in 2025–2026 is *where* you may send users to a web checkout. US apps can now link out from the app, the EU and Google Play allow it with a 10–15% store fee, and the UK and Australia are mid-change. Once that fee is added, a link-out from the app often earns **less** than an in-app purchase; the clear win is sign-ups that **start on the web** (your site, ads, email), which pay no store commission anywhere.
 
-At iStoria (5M+ learners), RevenueCat is our subscription engine on iOS and Android — one entitlement state across both stores, and constant paywall experiments — and purchases outside the stores go through a Stripe checkout, which we migrated from Paddle.
+At iStoria (6M+ learners), RevenueCat is our subscription engine on iOS and Android — one entitlement state across both stores, and constant paywall experiments — and purchases outside the stores go through a Stripe checkout, which we migrated from Paddle.
 
 | Feature | RevenueCat | Stripe |
 | --- | --- | --- |
@@ -8185,7 +8185,7 @@ Give the user the same App User ID on web and mobile by calling Purchases.logIn 
 
 # Sentry vs Firebase Crashlytics: Flutter Crash Monitoring
 
-Sentry vs Firebase Crashlytics for Flutter: grouping, release tracking, performance, source maps, and why a 5M-user app standardized on Sentry.
+Sentry vs Firebase Crashlytics for Flutter: grouping, release tracking, performance, source maps, and why a 6M-user app standardized on Sentry.
 
 ## Quick answer
 
@@ -8212,7 +8212,7 @@ At iStoria we standardized on **Sentry** because crash-free rate alone is not en
 
 Sentry's **fingerprinting and grouping** is meaningfully better. It groups similar stack traces intelligently, lets you custom-fingerprint (e.g. group by error code), and deduplicates noise. Crashlytics groups more crudely, which leads to either one issue ballooning with unrelated traces or many duplicate issues.
 
-For a 5M-user app where one crash can generate thousands of events, grouping quality is the difference between a triageable inbox and an ignored one.
+For a 6M-user app where one crash can generate thousands of events, grouping quality is the difference between a triageable inbox and an ignored one.
 
 ## Release health and regression detection
 
@@ -8302,9 +8302,9 @@ The Sentry Flutter SDK initializes in a few milliseconds on startup — negligib
 
 Choosing a state management package is the single most consequential architecture decision in a Flutter app. Get it right and every feature after it ships cheaply; get it wrong and the whole codebase calcifies.
 
-The packages below are evaluated on four criteria: **production readiness** (can it hold at 5M+ users?), **API ergonomics** (does it get out of the way?), **testing story** (can you unit-test state without a widget tree?), and **ecosystem maturity** (tooling, community, documentation).
+The packages below are evaluated on four criteria: **production readiness** (can it hold at 6M+ users?), **API ergonomics** (does it get out of the way?), **testing story** (can you unit-test state without a widget tree?), and **ecosystem maturity** (tooling, community, documentation).
 
-At iStoria (5M+ users, 50+ modules), we use **flutter_bloc + Cubit** for every feature. The consistency — every module follows the same event/state pattern — is why four engineers out-ship larger teams.
+At iStoria (6M+ users, 60+ modules), we use **flutter_bloc + Cubit** for every feature. The consistency — every module follows the same event/state pattern — is why four engineers out-ship larger teams.
 
 ## The packages
 
@@ -8314,7 +8314,7 @@ Reactive state management with events, states, and strict separation of business
 
 **Best for:** Production apps with complex state flows, multiple data sources, and teams that need consistency across modules.
 
-*Production note:* We use flutter_bloc across all 50+ modules at iStoria. The event/state pattern scales predictably — a new engineer reads any feature's event classes and understands its full behaviour. Combined with Either<Failure, T> error handling, it is the backbone of our 99.9% crash-free rate.
+*Production note:* We use flutter_bloc across all 60+ modules at iStoria. The event/state pattern scales predictably — a new engineer reads any feature's event classes and understands its full behaviour. Combined with Either<Failure, T> error handling, it is the backbone of our 99.9% crash-free rate.
 
 ### riverpod (9/10)
 
@@ -8348,7 +8348,7 @@ For production apps: flutter_bloc (or Cubit for simpler features). For compile-t
 
 ### Is flutter_bloc still the best choice for large Flutter apps?
 
-Yes for teams that need strict event-driven architecture and consistency across 50+ modules. Riverpod is a strong alternative for teams that prioritize compile-time safety. Both scale to millions of users.
+Yes for teams that need strict event-driven architecture and consistency across 60+ modules. Riverpod is a strong alternative for teams that prioritize compile-time safety. Both scale to millions of users.
 
 ---
 
@@ -8356,7 +8356,7 @@ Yes for teams that need strict event-driven architecture and consistency across 
 
 PDF handling in Flutter splits into three needs: **viewing** (rendering PDFs from URLs, assets, or files), **generating** (creating PDFs from data), and **editing** (filling forms, annotating). Each has different packages.
 
-This directory is evaluated by Abdelrahman Saed — the author of flutter_cached_pdfview, one of the most popular PDF viewing packages for Flutter (134+ stars, 57K+ downloads). The evaluations are based on real production use at iStoria and across client projects.
+This directory is evaluated by Abdelrahman Saed — the author of flutter_cached_pdfview, one of the most popular PDF viewing packages for Flutter (134+ stars, 57K+ downloads / 30 days). The evaluations are based on real production use at iStoria and across client projects.
 
 ## The packages
 
@@ -8404,7 +8404,7 @@ For most apps: flutter_cached_pdfview (caching and offline support by default). 
 
 Offline data is the backbone of a great mobile experience. The packages below handle three layers: **local databases** (structured storage), **key-value stores** (simple persistence), and **sync engines** (keeping local and server data in sync).
 
-At iStoria (5M+ users), we use **Drift + PowerSync** for structured offline-first data and **Hive** for the offline write queue. Every read is local; the server syncs in the background.
+At iStoria (6M+ users), we use **Drift + PowerSync** for structured offline-first data and **Hive** for the offline write queue. Every read is local; the server syncs in the background.
 
 ## The packages
 
@@ -8438,7 +8438,7 @@ Sync engine that keeps a local SQLite database in sync with a Postgres backend i
 
 **Best for:** Offline-first apps with a Postgres backend that need automatic sync and conflict resolution.
 
-*Production note:* PowerSync is the sync engine at iStoria. It streams changes between the local Drift database and Postgres, with selective per-key sync for 5M+ accounts. The UI never awaits a fetch to render — PowerSync reconciles in the background.
+*Production note:* PowerSync is the sync engine at iStoria. It streams changes between the local Drift database and Postgres, with selective per-key sync for 6M+ accounts. The UI never awaits a fetch to render — PowerSync reconciles in the background.
 
 ## FAQ
 
@@ -8660,7 +8660,7 @@ Service locator for Dart — register types at startup, resolve them anywhere wi
 
 **Best for:** Registering services, repositories, and API clients that need to be accessible outside the widget tree.
 
-*Production note:* We use get_it at iStoria for all service registration. Combined with injectable, it auto-wires dependencies at 50+ modules without manual registration errors.
+*Production note:* We use get_it at iStoria for all service registration. Combined with injectable, it auto-wires dependencies at 60+ modules without manual registration errors.
 
 ### injectable (8.5/10)
 
@@ -8668,7 +8668,7 @@ Code-generated dependency injection on top of get_it — annotate classes, get a
 
 **Best for:** Apps with 10+ services that want compile-time safety for dependency registration.
 
-*Production note:* injectable + get_it is our DI stack at iStoria. Every service, repository, and data source is annotated; injectable generates the registration; get_it resolves at runtime. Zero manual wiring across 50+ modules.
+*Production note:* injectable + get_it is our DI stack at iStoria. Every service, repository, and data source is annotated; injectable generates the registration; get_it resolves at runtime. Zero manual wiring across 60+ modules.
 
 ### provider (7/10)
 
@@ -8698,7 +8698,7 @@ RevenueCat SDK — cross-platform subscription management with receipt validatio
 
 **Best for:** Any subscription app. RevenueCat is the standard for Flutter IAP.
 
-*Production note:* RevenueCat is our subscription engine at iStoria (5M+ users). We run constant paywall A/B tests — family plans, returning-user redesigns, trial and pricing variants — all managed from the RevenueCat dashboard. The cross-platform entitlement system means iOS and Android share the same subscription state.
+*Production note:* RevenueCat is our subscription engine at iStoria (6M+ users). We run constant paywall A/B tests — family plans, returning-user redesigns, trial and pricing variants — all managed from the RevenueCat dashboard. The cross-platform entitlement system means iOS and Android share the same subscription state.
 
 ### in_app_purchase (7/10)
 
@@ -8916,7 +8916,7 @@ freezed + json_serializable + build_runner. This covers immutable data classes (
 
 # Flutter Clean Architecture: A Complete Guide
 
-Clean Architecture in Flutter is not about layers for the sake of layers — it is about making change cheap and testing easy. On iStoria, a 5M+ user education app with 50+ modules, Clean Architecture is what lets a 4-engineer squad ship weekly without a tangled rewrite every quarter.
+Clean Architecture in Flutter is not about layers for the sake of layers — it is about making change cheap and testing easy. On iStoria, a 6M+ user education app with 60+ modules, Clean Architecture is what lets a 4-engineer squad ship weekly without a tangled rewrite every quarter.
 
 The core idea is the dependency rule: dependencies point inward. The domain layer knows nothing about Flutter, HTTP, or SQLite. The data layer implements the domain's contracts. The presentation layer talks to the domain through use cases. Each boundary is an interface, which means you can swap the database, the HTTP client, or the state management library without touching the business rules.
 
@@ -8970,7 +8970,7 @@ The rule of thumb: **use Clean Architecture when the business logic is complex e
 
 The layered structure pays for itself in testing. The domain is tested with pure unit tests — no mocks of Flutter, HTTP, or databases. The data layer is tested with fakes for remote/local sources. The presentation layer is tested with mocked use cases and widget tests.
 
-This is the single biggest payoff: you can test the business rules in milliseconds, without a device, without a network mock, without waiting for a build. On a 50+ module codebase, that speed is what keeps the team shipping.
+This is the single biggest payoff: you can test the business rules in milliseconds, without a device, without a network mock, without waiting for a build. On a 60+ module codebase, that speed is what keeps the team shipping.
 
 ## Recommended folder structure
 
@@ -9110,7 +9110,11 @@ The BLoC lives in the presentation layer and depends on use cases or repositorie
 
 # Flutter Feature-First Modular Architecture
 
-Feature-first modular architecture is the difference between a Flutter codebase that scales and one that collapses under its own weight. At iStoria, we run 50+ modules across a 4-engineer squad. If everything lived in a flat `lib/` folder, nobody would be able to find anything, and every change would risk breaking an unrelated feature.
+## Quick answer
+
+**Feature-first modular architecture groups each feature's presentation, domain and data code into one self-contained module, instead of splitting the app into global `models/`, `widgets/` and `repositories/` folders.** Framework plumbing (networking, DI, routing, theme) lives in `core/`, cross-feature entities and widgets live in `shared/`, and features talk to each other only through barrel files or contracts, never each other's internals. Start with feature folders inside one app package, and extract them into Dart packages (for example with Melos) once you have 20+ features and stable boundaries. At iStoria this structure carries 60+ modules with a 4-engineer squad.
+
+Feature-first modular architecture is the difference between a Flutter codebase that scales and one that collapses under its own weight. At iStoria, we run 60+ modules across a 4-engineer squad. If everything lived in a flat `lib/` folder, nobody would be able to find anything, and every change would risk breaking an unrelated feature.
 
 Feature-first means the code is organized by *feature* (lesson, course, auth, profile), not by *type* (all models together, all widgets together, all repositories together). Each feature owns its own widgets, state, data, and domain. Features communicate through contracts, not through direct imports of each other's internals.
 
@@ -9147,9 +9151,9 @@ Features should not import each other directly. Instead:
 2. **Navigation via routing** — features do not push each other's widgets directly. They call a route name registered in the core router. This decouples features from each other's widget trees.
 3. **Event-based** — for loose coupling, a simple event bus or stream can work, but use sparingly. Over-reliance on events makes the data flow impossible to trace.
 
-## Managing 50+ Modules
+## Managing 60+ Modules
 
-At iStoria's scale (50+ modules, 5M+ users), feature-first modular architecture is survival. The key practices:
+At iStoria's scale (60+ modules, 6M+ users), feature-first modular architecture is survival. The key practices:
 
 - Each feature has an owner. When a bug appears in the lesson flow, there is exactly one engineer who knows that feature cold.
 - Features are independently testable. Each feature has its own test directory testing its BLoC, repository, and widgets in isolation.
@@ -9296,7 +9300,7 @@ core/ holds framework-level concerns: the network client, DI container, router, 
 
 An offline-first app does not just "work without internet" — it treats the local database as the single source of truth and syncs to the server as a background concern. Users read and write against local data with zero latency, and the sync engine reconciles changes when connectivity returns.
 
-At iStoria, we serve 5M+ users across regions with unreliable connectivity. An offline-first architecture is not a luxury; it is the reason the app feels instant. We use PowerSync on top of Drift to handle the sync engine, but the patterns in this guide apply regardless of your sync technology.
+At iStoria, we serve 6M+ users across regions with unreliable connectivity. An offline-first architecture is not a luxury; it is the reason the app feels instant. We use PowerSync on top of Drift to handle the sync engine, but the patterns in this guide apply regardless of your sync technology.
 
 This is a how-to/template guide — the specific pattern for building offline-first data flows. For the full story of why we chose this architecture and what it took to scale it at iStoria, read the offline-first sync case study.
 
@@ -9486,7 +9490,7 @@ Offline-first means the app works without connectivity but still treats the serv
 
 ### Do I need PowerSync, or can I build my own sync engine?
 
-You can build your own with a change log table + polling or SSE, but it is significant engineering effort — conflict resolution, reconnection logic, partial sync recovery, and schema migrations all become your problem. PowerSync handles these for you. For a team of 4 engineers serving 5M users, a managed sync layer was the right call. Build your own only if you have a dedicated platform team.
+You can build your own with a change log table + polling or SSE, but it is significant engineering effort — conflict resolution, reconnection logic, partial sync recovery, and schema migrations all become your problem. PowerSync handles these for you. For a team of 4 engineers serving 6M users, a managed sync layer was the right call. Build your own only if you have a dedicated platform team.
 
 ### How do I handle conflicts in an offline-first app?
 
@@ -9500,7 +9504,7 @@ The repository pattern is the single most impactful structural pattern in a Flut
 
 At iStoria, every feature has at least one repository. The repository is the only thing the presentation layer (BLoC/Cubit) knows about when it needs data. Whether that data comes from the API, the local Drift database, or PowerSync's sync layer is the repository's business — nobody else's.
 
-This guide shows the pattern as we use it in production: abstract contracts in the domain, concrete implementations in the data layer, and the cache/offline strategies that make a 5M-user app feel instant.
+This guide shows the pattern as we use it in production: abstract contracts in the domain, concrete implementations in the data layer, and the cache/offline strategies that make a 6M-user app feel instant.
 
 ## What the Repository Pattern Actually Does
 
@@ -9711,7 +9715,7 @@ In an offline-first architecture, the repository reads exclusively from the loca
 
 Dependency injection (DI) is the plumbing that makes Clean Architecture work. Without it, your BLoCs new up their own repositories, your repositories new up their own HTTP clients, and before long every class is wired to concrete implementations that cannot be mocked or swapped.
 
-Flutter has three main DI approaches: Provider (widget-tree based), get_it (service locator), and injectable (code generation on top of get_it). Each has trade-offs. At iStoria, we use get_it + injectable across our 50+ module codebase — it handles the scale without widget-tree coupling or manual registration.
+Flutter has three main DI approaches: Provider (widget-tree based), get_it (service locator), and injectable (code generation on top of get_it). Each has trade-offs. At iStoria, we use get_it + injectable across our 60+ module codebase — it handles the scale without widget-tree coupling or manual registration.
 
 This guide compares all three, shows when to use each, and provides a production wiring pattern with annotated factories, singletons, and environment-based registration.
 
@@ -9761,7 +9765,7 @@ get_it is a simple service locator. You register dependencies in a global contai
 
 injectable generates the get_it registration code from annotations. You annotate your classes with `@injectable`, `@singleton`, `@LazySingleton`, and injectable creates the wiring for you.
 
-**Pros:** All the benefits of get_it, minus the manual registration. Adding a new dependency is just annotating the class and running build_runner. Supports environments (dev, prod, test) for different registrations. Scales effortlessly to 50+ modules.
+**Pros:** All the benefits of get_it, minus the manual registration. Adding a new dependency is just annotating the class and running build_runner. Supports environments (dev, prod, test) for different registrations. Scales effortlessly to 60+ modules.
 
 **Cons:** Requires code generation (build_runner). Adds a build step to the development workflow. The generated code is verbose (but you never read it).
 
@@ -9942,11 +9946,11 @@ BLoCs should be factory-scoped (@injectable, not @singleton) in most cases. A ne
 
 # Flutter BLoC Architecture: Structuring Events, States & Logic
 
-BLoC (Business Logic Component) is the state management pattern we use across iStoria's 50+ modules. It separates events (what happened), states (what the UI should show), and the bloc itself (the pure logic that transforms events into states). The result is testable state management that works for both simple and complex feature flows.
+BLoC (Business Logic Component) is the state management pattern we use across iStoria's 60+ modules. It separates events (what happened), states (what the UI should show), and the bloc itself (the pure logic that transforms events into states). The result is testable state management that works for both simple and complex feature flows.
 
 The BLoC ecosystem has two flavors: full BLoC (event-driven, using `EventTransformer`s and `on<Event>` handlers) and Cubit (simpler, function-based with `emit()`). At iStoria we use both — Cubit for features with straightforward state transitions, BLoC for features with complex event flows, debouncing, or analytics requirements.
 
-This guide covers structuring events, states, and blocs the way a production team does it — not the minimal tutorial version, but the patterns that survive in a 5M-user codebase.
+This guide covers structuring events, states, and blocs the way a production team does it — not the minimal tutorial version, but the patterns that survive in a 6M-user codebase.
 
 ## BLoC vs. Cubit: When to Use Which
 
@@ -10253,7 +10257,7 @@ Store the last known data in your error state. Instead of a bare LessonError, in
 
 Error handling in Flutter has two layers: the domain layer (recoverable failures your code handles gracefully) and the platform layer (unexpected crashes you cannot recover from but must report). Mixing them up — catching everything in one big try/catch or throwing exceptions across layers — leads to bugs that are hard to trace and crashes that go unreported.
 
-At iStoria, we maintain a 99.9% crash-free rate across 5M+ users. The pattern that makes this possible is `Either<Failure, T>` for recoverable errors and structured crash reporting (Sentry) for everything else. Each layer has a clear responsibility: repositories map exceptions to domain Failures, BLoCs fold over Either, and the platform layer catches the unexpected.
+At iStoria, we maintain a 99.9% crash-free rate across 6M+ users. The pattern that makes this possible is `Either<Failure, T>` for recoverable errors and structured crash reporting (Sentry) for everything else. Each layer has a clear responsibility: repositories map exceptions to domain Failures, BLoCs fold over Either, and the platform layer catches the unexpected.
 
 This guide covers the full pattern — from defining Failure types to wiring up async error zones and crash reporting — as we use it in production.
 
@@ -10571,7 +10575,7 @@ Wrap your app in runZonedGuarded in main() and set FlutterError.onError. These c
 
 Testing in Flutter follows a pyramid: lots of fast unit tests, a moderate number of widget tests, and a few slow integration tests. The mistake most teams make is inverting the pyramid — writing few unit tests and relying on slow integration tests that are brittle, flaky, and give feedback minutes after a change.
 
-At iStoria, our 50+ module codebase has thousands of tests running in CI on every pull request. The strategy is simple: domain logic is unit-tested to the extreme, presentation is widget-tested with mocked dependencies, and only critical user journeys get integration tests. This keeps the suite fast (under 3 minutes) and trustworthy (no flaky tests).
+At iStoria, our 60+ module codebase has thousands of tests running in CI on every pull request. The strategy is simple: domain logic is unit-tested to the extreme, presentation is widget-tested with mocked dependencies, and only critical user journeys get integration tests. This keeps the suite fast (under 3 minutes) and trustworthy (no flaky tests).
 
 This guide covers what to test at each layer, the patterns we use, and how to keep a large test suite maintainable.
 
@@ -10889,7 +10893,7 @@ Use golden tests for small, reusable components (cards, buttons) rather than ful
 
 # Flutter Build & Release Pipeline: Flavors, CI/CD, Stores
 
-A build and release pipeline is the difference between shipping confidently every week and dreading every release. At iStoria, we ship to 5M+ users on a weekly cadence with 99.9% crash-free sessions. That is not luck — it is a pipeline that builds, tests, signs, and deploys with zero manual steps.
+A build and release pipeline is the difference between shipping confidently every week and dreading every release. At iStoria, we ship to 6M+ users on a weekly cadence with 99.9% crash-free sessions. That is not luck — it is a pipeline that builds, tests, signs, and deploys with zero manual steps.
 
 This guide is a reference (not a tutorial) for the full pipeline: flavor configuration, CI/CD setup, store deployment, and the guardrails that prevent bad releases. For a step-by-step flavors tutorial, see our Flutter build flavors article. For the broader release-engineering story (trunk-based development, feature flags, staged rollout), see our release engineering case study.
 
@@ -11159,13 +11163,13 @@ Use Fastlane match for iOS (stores certificates in a private repo, team members 
 
 ### What is staged rollout and why does it matter?
 
-Staged rollout releases your app to a small percentage of users first (1%), then gradually increases (10% → 50% → 100%) over hours or days. If the crash-free rate drops or a critical bug surfaces at 1%, you halt the rollout before it reaches the majority of users. This is the single most important guardrail for a 5M-user app — it turns a bad release from a crisis into a minor incident.
+Staged rollout releases your app to a small percentage of users first (1%), then gradually increases (10% → 50% → 100%) over hours or days. If the crash-free rate drops or a critical bug surfaces at 1%, you halt the rollout before it reaches the majority of users. This is the single most important guardrail for a 6M-user app — it turns a bad release from a crisis into a minor incident.
 
 ---
 
 # Flutter Performance Architecture: Profiling & Optimization
 
-Flutter performance is about two things: not doing unnecessary work on the UI thread, and not blocking the UI thread with work that belongs elsewhere. Jank (dropped frames) happens when the build, layout, or paint phase of a frame takes longer than 16ms (for 60fps). At iStoria, we serve 5M+ users on devices ranging from flagships to low-end Android phones — keeping 60fps across that range requires disciplined architecture, not just clever tricks.
+Flutter performance is about two things: not doing unnecessary work on the UI thread, and not blocking the UI thread with work that belongs elsewhere. Jank (dropped frames) happens when the build, layout, or paint phase of a frame takes longer than 16ms (for 60fps). At iStoria, we serve 6M+ users on devices ranging from flagships to low-end Android phones — keeping 60fps across that range requires disciplined architecture, not just clever tricks.
 
 This guide covers the performance patterns we use: profiling methodology, build optimization, list virtualization, image handling, isolate offloading, and memory management. These are the patterns that separate a smooth app from a janky one at scale.
 

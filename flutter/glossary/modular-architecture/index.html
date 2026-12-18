@@ -31,7 +31,7 @@
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>What is Modular Flutter Architecture? Feature Modules | Abdelrahman Saed</title>
-    <meta name="description" content="Modular architecture in Flutter splits the app into independent feature modules, each owning its own UI, logic, and data. Scales to 50+ modules at 5M-user scale." />
+    <meta name="description" content="Modular architecture in Flutter splits the app into independent feature modules, each owning its own UI, logic, and data. Scales to 60+ modules at 6M-user scale." />
     <meta name="author" content="Abdelrahman Saed" />
     <meta name="robots" content="index, follow" />
     <meta name="keywords" content="Lead Mobile Engineer, Mobile Engineer, Flutter Architect, Flutter, Dart, iOS, Android, BLoC, Cubit, Clean Architecture, Abdelrahman Saed, binSaed" />
@@ -50,11 +50,11 @@
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://bnsaed.com/flutter/glossary/modular-architecture/" />
     <meta property="og:title" content="What is Modular Flutter Architecture? Feature Modules" />
-    <meta property="og:description" content="Modular architecture in Flutter splits the app into independent feature modules, each owning its own UI, logic, and data. Scales to 50+ modules at 5M-user scale." />
+    <meta property="og:description" content="Modular architecture in Flutter splits the app into independent feature modules, each owning its own UI, logic, and data. Scales to 60+ modules at 6M-user scale." />
     <meta property="og:image" content="https://bnsaed.com/hub-og/flutter.png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="Abdelrahman Saed — Lead Mobile Engineer & Flutter Architect. 5M+ users, 99.9% crash-free, 75% faster releases." />
+    <meta property="og:image:alt" content="Abdelrahman Saed — Lead Mobile Engineer & Flutter Architect. 6M+ users, 99.9% crash-free, 75% faster releases." />
     <meta property="og:site_name" content="Abdelrahman Saed" />
 
     <!-- Twitter -->
@@ -63,9 +63,9 @@
     <meta name="twitter:creator" content="@bin____saed" />
     <meta name="twitter:url" content="https://bnsaed.com/flutter/glossary/modular-architecture/" />
     <meta name="twitter:title" content="What is Modular Flutter Architecture? Feature Modules" />
-    <meta name="twitter:description" content="Modular architecture in Flutter splits the app into independent feature modules, each owning its own UI, logic, and data. Scales to 50+ modules at 5M-user scale." />
+    <meta name="twitter:description" content="Modular architecture in Flutter splits the app into independent feature modules, each owning its own UI, logic, and data. Scales to 60+ modules at 6M-user scale." />
     <meta name="twitter:image" content="https://bnsaed.com/hub-og/flutter.png" />
-    <meta name="twitter:image:alt" content="Abdelrahman Saed — Lead Mobile Engineer & Flutter Architect. 5M+ users, 99.9% crash-free, 75% faster releases." />
+    <meta name="twitter:image:alt" content="Abdelrahman Saed — Lead Mobile Engineer & Flutter Architect. 6M+ users, 99.9% crash-free, 75% faster releases." />
 
     <!-- Structured Data (JSON-LD)
          A single connected @graph with stable @id anchors (#person, #website,
@@ -76,7 +76,7 @@
          this static copy is the identity baseline the SPA ships with. -->
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"DefinedTerm","name":"Modular Architecture","description":"Modular architecture in Flutter organizes the codebase into self-contained feature modules, each responsible for one domain of functionality. Every module owns its UI (pages, widgets), state management (BLoC/Cubit), domain logic (entities, repository contracts), and data layer (APIs, databases). Modules communicate through well-defined interfaces, never reaching into each other's internals.","url":"https://bnsaed.com/flutter/glossary/modular-architecture/","inLanguage":"en","termCode":"Modular Architecture","isPartOf":{"@id":"https://bnsaed.com/#website"}}</script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://bnsaed.com/"},{"@type":"ListItem","position":2,"name":"Flutter Reference","item":"https://bnsaed.com/flutter/"},{"@type":"ListItem","position":3,"name":"Modular Architecture","item":"https://bnsaed.com/flutter/glossary/modular-architecture/"}]}</script>
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is the difference between modular architecture and Clean Architecture?","acceptedAnswer":{"@type":"Answer","text":"Clean Architecture defines the layering within a feature (domain → data → presentation). Modular architecture defines the feature boundaries themselves. They are complementary: each module in a modular architecture follows Clean Architecture internally. At iStoria, every one of our 50+ modules is internally Clean-Architected."}}]}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is the difference between modular architecture and Clean Architecture?","acceptedAnswer":{"@type":"Answer","text":"Clean Architecture defines the layering within a feature (domain → data → presentation). Modular architecture defines the feature boundaries themselves. They are complementary: each module in a modular architecture follows Clean Architecture internally. At iStoria, every one of our 60+ modules is internally Clean-Architected."}}]}</script>
 
     <!-- Fonts: loaded from the document head (not CSS @import) so the browser
          discovers them immediately instead of after the CSS bundle downloads.
@@ -110,9 +110,9 @@
     <link rel="icon" type="image/png" sizes="512x512" href="/icon-512.png" />
     <link rel="apple-touch-icon" href="/icon-192.png" />
     <link rel="manifest" href="/site.webmanifest" />
-    <script type="module" crossorigin src="/assets/index-D15137nr.js"></script>
+    <script type="module" crossorigin src="/assets/index-CNbNM4G-.js"></script>
     <link rel="modulepreload" crossorigin href="/assets/react-vendor-B2qPguBR.js">
-    <link rel="stylesheet" crossorigin href="/assets/index-BN7S2TgY.css">
+    <link rel="stylesheet" crossorigin href="/assets/index-Bet3j2jp.css">
       <style id="prerender-fallback">
 #root .prerender-content{min-height:100vh;background:#f4eddd;color:#211c17;font-family:Georgia,'Times New Roman',serif;line-height:1.7}
 #root .prerender-content .pr-wrap{max-width:48rem;margin:0 auto;padding:3.5rem 1.5rem 5rem}
@@ -192,7 +192,7 @@
   data/             — datasources, repository implementations
   presentation/     — bloc, pages, widgets
   story.dart        — public API (barrel file, exports only what other modules need)</code></pre>
-<p>At iStoria, 50+ feature modules and 140+ routes are organized this way. A new engineer opens any feature folder and knows exactly where everything lives — the structure is the same in every module.</p>
+<p>At iStoria, 60+ feature modules and 140+ routes are organized this way. A new engineer opens any feature folder and knows exactly where everything lives — the structure is the same in every module.</p>
 <p>The critical discipline: <strong>modules export only through their barrel file</strong> (<code>story.dart</code>). Other modules import from <code>features/story/story.dart</code>, never from <code>features/story/presentation/bloc/story_bloc.dart</code>. This prevents coupling — a module's internal refactor never breaks another module.</p>
 
         <h2>When to use it</h2>
@@ -214,7 +214,7 @@
           <li>Consistency — every module follows the same structure, so onboarding is fast</li>
           <li>Parallel development — engineers work on different modules without conflicts</li>
           <li>Selective compilation — unused modules can be excluded (potential for dynamic features)</li>
-          <li>Scales to 50+ modules without entropy — iStoria proves it at 5M+ users</li>
+          <li>Scales to 60+ modules without entropy — iStoria proves it at 6M+ users</li>
         </ul>
         <h2>Tradeoffs</h2>
         <ul>
@@ -227,7 +227,6 @@
         <ul>
           <li><a href="/flutter/compare/flutter-vs-react-native/">Flutter vs React Native</a></li>
           <li><a href="/flutter/compare/flutter-vs-kotlin-multiplatform/">Flutter vs Kotlin Multiplatform</a></li>
-          <li><a href="/flutter/compare/patrol-vs-maestro/">Patrol vs Maestro</a></li>
         </ul>
         <h2>Related articles</h2>
         <ul>
@@ -235,7 +234,7 @@
         </ul>
         <h2>Related case studies</h2>
         <ul>
-          <li><a href="/case-studies/istoria/">Scaling iStoria: Offline-First Architecture for 5M+ Learners</a></li>
+          <li><a href="/case-studies/istoria/">Scaling iStoria: Offline-First Architecture for 6M+ Learners</a></li>
         </ul>
         <h2>Package picks</h2>
         <ul>
@@ -244,11 +243,12 @@
         </ul>
         <h2>FAQ</h2>
         <h3>What is the difference between modular architecture and Clean Architecture?</h3>
-        <p>Clean Architecture defines the layering within a feature (domain → data → presentation). Modular architecture defines the feature boundaries themselves. They are complementary: each module in a modular architecture follows Clean Architecture internally. At iStoria, every one of our 50+ modules is internally Clean-Architected.</p>
+        <p>Clean Architecture defines the layering within a feature (domain → data → presentation). Modular architecture defines the feature boundaries themselves. They are complementary: each module in a modular architecture follows Clean Architecture internally. At iStoria, every one of our 60+ modules is internally Clean-Architected.</p>
 
         <hr />
         <p class="pr-muted"><strong>Available for hire.</strong> Abdelrahman Saed is a Lead Mobile Engineer (Flutter) — open to full-time, fractional, contract, or advisory work. <a href="/hire/">Hire me →</a></p>
         <p class="pr-muted"><a href="https://calendly.com/bnsaed/meet">Book a 20-minute call</a> · <a href="https://bnsaed.com/CV/cv.pdf">Download the CV (PDF)</a> · <a href="/hire/">See how I work</a></p>
+        <p class="pr-muted">Explore: <a href="/flutter/">Flutter Reference — glossary, comparisons &amp; guides</a> · <a href="/articles/">Articles</a> · <a href="/case-studies/">Case studies</a> · <a href="/projects/">Projects</a></p>
       </div>
     </div></div>
   </body>

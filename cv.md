@@ -17,7 +17,7 @@
 
 ## Summary
 
-Lead Mobile Engineer with **7+ years** shipping production iOS and Android apps to **5M+ users** — Flutter, Dart, BLoC / Cubit, Clean Architecture. Lead a 4-engineer squad at [iStoria](https://istoria.app/en/) (EdTech · English language learning), owning architecture, release governance, and delivery for a **50+ module** codebase. Shipped **350+ production releases**, reviewed **900+ PRs**, sustained a **99.9% crash-free rate**, and cut the release cycle from **4 weeks to 1**.
+Lead Mobile Engineer with **7+ years** shipping production iOS and Android apps to **6M+ users** — Flutter, Dart, BLoC / Cubit, Clean Architecture. Lead a 4-engineer squad at [iStoria](https://istoria.app/en/) (EdTech · English language learning), owning architecture, release governance, and delivery for a **60+ module** codebase. Shipped **350+ production releases**, reviewed **900+ PRs**, sustained a **99.9% crash-free rate**, and cut the release cycle from **4 weeks to 1**.
 
 ## Skills
 
@@ -34,9 +34,9 @@ Lead Mobile Engineer with **7+ years** shipping production iOS and Android apps 
 **Jun 2025 – Present** · [iStoria](https://istoria.app/en/) (EdTech · English Language Learning) · Riyadh, Saudi Arabia (Hybrid)
 *Stack: Flutter, Dart, BLoC, Cubit, PowerSync, Drift, Firebase, Sentry, GitHub Actions, GraphQL, REST*
 
-- Lead a 4-engineer iOS/Android squad — defining architecture direction, hiring bar, release governance, and quarterly roadmaps balancing feature velocity against tech debt for a user base of **5M+**.
+- Lead a 4-engineer iOS/Android squad — defining architecture direction, hiring bar, release governance, and quarterly roadmaps balancing feature velocity against tech debt for a user base of **6M+**.
 - Cut release cycle **75% (4 weeks → 1 week)** via trunk-based development, feature flags, and end-to-end CI/CD ownership (Codemagic, GitHub Actions, store releases).
-- Architected modular Flutter codebase with **50+ feature modules** and **140+ routes** applying SOLID and MVVM, documented via RFCs and enforced through CI quality gates and code review.
+- Architected modular Flutter codebase with **60+ feature modules** and **140+ routes** applying SOLID and MVVM, documented via RFCs and enforced through CI quality gates and code review.
 - Led migration to [CleverTap](https://clevertap.com/) as the primary engagement platform, deprecating the previous stack with **zero data loss** for active accounts.
 - Hardened production security end-to-end: PII masked in logs and Sentry breadcrumbs, Android cleartext traffic disabled, and TLS certificate validation enforced across the app.
 - Cut QA turnaround by shipping internal tooling that builds APKs from any GitHub branch on demand, removing manual hand-offs from the test loop.
